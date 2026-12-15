@@ -1,18 +1,15 @@
-##### https://residenzabelcanto.pl/
+##### https://residenzabelcanto.pl/?page=2
 LEN 23153
-COUNT onebutton 0
-COUNT api 1
-## api :: ja Apartamenty Standard Kontekst Galeria Twórcy Kontakt EN Katalog nieruchomości EN Zadzwoń do nas Napisz do nas Biuro sprzedaży sprzedaz@residenzabelcanto.pl + 48 533 808 848 + 48 535 868 838 Apartamenty w centrum Krakowa Kraków · Grzegórzki 
-COUNT dostępn 22
-## dostępn :: ej Piętro - od najniższego Piętro - od najwyższego Numer - od najmniejszego Numer - od największego Dostępne Residenza Belcanto Mieszkanie nr 1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostęp
-## dostępn ::  1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostęp
-## dostępn ::  2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 3 Zapytaj 891 000 zł 20 000 zł /m 2 Powierzchnia 44.55 m 2 + 25.48 m 2 Pokoje 2 pok. Piętro Parter Dostęp
-COUNT rezerwac 16
-## rezerwac ::  zł zł Liczba pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od na
-## rezerwac ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najmniejszych P
-## rezerwac ::  wyświetlania: Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od na
-COUNT sprzedan 14
-## sprzedan ::  pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Po
-## sprzedan :: rtuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od naj
-## sprzedan :: : Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Po
-COUNT json 0
+COUNT Mieszkanie.nr.d+ 0
+##### https://residenzabelcanto.pl/?strona=2
+LEN 23153
+COUNT Mieszkanie.nr.d+ 0
+##### https://residenzabelcanto.pl/?per_page=200
+LEN 23153
+COUNT Mieszkanie.nr.d+ 0
+##### https://residenzabelcanto.pl/?limit=200
+LEN 23153
+COUNT Mieszkanie.nr.d+ 0
+##### https://residenzabelcanto.pl/?p=2
+LEN 23153
+COUNT Mieszkanie.nr.d+ 0
