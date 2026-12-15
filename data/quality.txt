@@ -1,2 +1,2 @@
 Kontrola jakości 2026-12-15
-- Mogilska 31 (Warimpex, Grzegórzki): liczba lokali w konfiguracji 145 < dostępne + sprzedane 166 – zaktualizuj total_units.
+Bez uwag.

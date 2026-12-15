@@ -50,7 +50,9 @@ def clean(snaps):
         n = len(snaps[d])
         if 0 < i < len(dates) - 1:
             lo = min(len(snaps[dates[i - 1]]), len(snaps[dates[i + 1]]))
-            if lo >= 10 and n < 0.5 * lo:
+            prv, nxt = len(snaps[dates[i - 1]]), len(snaps[dates[i + 1]])
+            # dolina: plik wyraźnie mniejszy niż oba sąsiednie, a następny wraca do poziomu poprzedniego (±5%)
+            if lo >= 10 and (n < 0.5 * lo or (n < 0.85 * lo and abs(nxt - prv) <= 0.05 * prv)):
                 dropped.append(d)
                 continue
         keep.append(d)
@@ -368,6 +370,12 @@ def build_investment(inv):
                 if k is None: la.append(u)
                 else: ls.pop(k)
             sold, added = ls, la
+        # masowa przebudowa pliku (zmiana numeracji/metraży): w jednym kroku zniknęło i pojawiło się ≥ 10 pozycji
+        # w podobnej liczbie – za sprzedaż uznajemy tylko różnicę
+        if min(len(sold), len(added)) >= 10 and abs(len(sold) - len(added)) <= 0.2 * max(len(sold), len(added)):
+            k_ = len(sold) - len(added)
+            reprice_steps.append((b, min(len(sold), len(added))))
+            sold, added = (sorted(sold)[:k_] if k_ > 0 else []), (sorted(added)[:-k_] if k_ < 0 else [])
         if sold or added:
             changed_steps += 1
         # lokal, który zniknął i w ciągu 60 dni wrócił (ta sama powierzchnia) = wycofanie/rezerwacja, nie sprzedaż
