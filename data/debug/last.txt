@@ -1,0 +1,54 @@
+## mog31 2026-12-15 https://cyfrowydeweloper.pl/_danegovpl/36/export/ceny-mogilska31-2026-12-15.csv HTTP 200 bytes 89836
+rows 236
+0 Firma
+1 Numer identyfikacji podatkowej (NIP)
+2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+19 Sposób kontaktu nabywcy z podmiotem obowiązanym
+20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycy
+28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwesty
+29 Rodzaj nieruchomości
+30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
+34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
+35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lo
+37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czer
+39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pomieszczenia przynależnego
+40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinne
+43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego
+44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowią
+45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonani
+46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rze
+47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia
+['Mogilska Office 3', '5213871879', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'X', 'telefon, mail, biuro sprzedaży', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '31-37', '31-545', '19,966034', '50,066370', 'lokal mieszkalny', 'M1', '17333,33', '2026-09-16 00:00:00', '1116959,79', '2026-09-16 00:00:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Mogilska Office 3', '5213871879', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'X', 'telefon, mail, biuro sprzedaży', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '31-37', '31-545', '19,966034', '50,066370', 'lokal mieszkalny', 'M2', '17950,00', '2026-01-29 00:00:00', '637225,00', '2026-01-29 00:00:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Mogilska Office 3', '5213871879', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '35', 'X', '31-545', 'X', 'telefon, mail, biuro sprzedaży', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Mogilska', '31-37', '31-545', '19,966034', '50,066370', 'lokal mieszkalny', 'M7', '19656,00', '2026-04-03 00:00:00', '1085797,44', '2026-04-03 00:00:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+parsed units: 85
