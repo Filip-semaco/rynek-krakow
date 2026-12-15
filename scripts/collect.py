@@ -55,7 +55,8 @@ GOOD_TYPE = re.compile(r"mieszka|apartament|dom jednorodz")
 
 def units_from_table(rows):
     if not rows: return []
-    hdr = rows[0]; ppm2 = price = typ = None; locs = []; slocs = []; pdc = None
+    hdr = rows[0]; ppm2 = price = typ = idc = None; locs = []; slocs = []; pdc = None
+    seen = set()   # jeden lokal bywa powtórzony w kilku wierszach (osobny wiersz na każdą komórkę/miejsce postojowe)
     for i, h in enumerate(hdr):
         n = norm(h)
         if pdc is None and n.startswith("data") and "cena lokalu" in n and "pomieszcz" not in n: pdc = i
@@ -70,6 +71,8 @@ def units_from_table(rows):
             typ = i; continue
         if re.search(r"lokalizacji przedsięwzięcia|lokalizacja przedsięwzięcia|przestrzenn|budynek|^etap|nazwa inwestycji|nazwa przedsięwzięcia", n): locs.append(i)
         elif re.search(r"adresu lokalu|dodatkowe lokalizacje", n): slocs.append(i)
+        if idc is None and ("identyfikator lokalu" in n or "nadany przez" in n or n in ("numer lokalu", "nr lokalu", "id lokalu")) and "pomieszcz" not in n and "adres" not in n:
+            idc = i
     out = []
     area_col = None
     if ppm2 is None or price is None:
@@ -89,6 +92,11 @@ def units_from_table(rows):
         if typ is not None and typ < len(r):
             t = norm(r[typ])
             if t and t != "x" and (BAD_TYPE.search(t) or not GOOD_TYPE.search(t)): continue
+        if idc is not None and idc < len(r):
+            uid = clean(r[idc]).lower()
+            if uid and uid != "x":
+                if uid in seen: continue
+                seen.add(uid)
         area = num(r[area_col]) if area_col is not None and area_col < len(r) else pr / p2
         if not area or not 10 <= area <= 400 or not 6000 <= p2 <= 50000: continue
         if area_col is not None and typ is None and norm(r[0]) and BAD_TYPE.search(norm(r[0])): continue
@@ -249,6 +257,31 @@ def rows(key, day):
     print([rr[0][i][:25] for i in keep])
     for r in rr[1:]: print([str(r[i])[:22] if i < len(r) else "" for i in keep])
 
+def rebuild(keys):
+    """Przelicza istniejące migawki od nowa (te same daty) po poprawce parsera."""
+    for key in keys or list(CFG["sources"]):
+        src = CFG["sources"][key]
+        invs = [i for i in CFG["investments"] if i["source"] == key]
+        if not invs: continue
+        files = dict(list_files(src))
+        snaps = {i["id"]: load_snap(i["id"]) for i in invs}
+        dates = sorted(set().union(*[set(v) for v in snaps.values()]))
+        todo = [(d, files[d]) for d in dates if d in files]
+        miss = [d for d in dates if d not in files]
+        ch = []
+        with ThreadPoolExecutor(6) as ex:
+            for d, url, units, err in ex.map(fetch_units, todo):
+                if units is None: miss.append(d); continue
+                for inv in invs:
+                    new = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u["loc"])]
+                    old = snaps[inv["id"]].get(d)
+                    if old is not None and len(old) != len(new): ch.append((inv["id"], d, len(old), len(new)))
+                    snaps[inv["id"]][d] = new
+        for inv in invs:
+            (SNAP / f"{inv['id']}.json").write_text(json.dumps(snaps[inv["id"]], separators=(",", ":")), "utf-8")
+        print("##", key, "dat", len(dates), "pobrane", len(todo), "brak pliku", len(miss), "zmienione", len(ch), flush=True)
+        for c in ch[:4] + ch[-2:]: print("   ", c)
+
 def peek(key, day):
     files = list_files(CFG["sources"][key])
     d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
@@ -344,6 +377,8 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "rebuild":
+        rebuild(sys.argv[2:])
     elif m == "rows":
         rows(sys.argv[2], sys.argv[3])
     elif m == "peekall":
