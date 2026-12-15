@@ -1,15 +1,2 @@
-##### https://residenzabelcanto.pl/?page=2
-LEN 23153
-COUNT Mieszkanie.nr.d+ 0
-##### https://residenzabelcanto.pl/?strona=2
-LEN 23153
-COUNT Mieszkanie.nr.d+ 0
-##### https://residenzabelcanto.pl/?per_page=200
-LEN 23153
-COUNT Mieszkanie.nr.d+ 0
-##### https://residenzabelcanto.pl/?limit=200
-LEN 23153
-COUNT Mieszkanie.nr.d+ 0
-##### https://residenzabelcanto.pl/?p=2
-LEN 23153
-COUNT Mieszkanie.nr.d+ 0
+## noho 2026-12-15 416
+416 małopolskie | krakowski | kraków | kraków | mogilska | 130,132,134,136 | 31-445
