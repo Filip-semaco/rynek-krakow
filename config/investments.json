@@ -195,8 +195,14 @@
       },
       "total_units": 121,
       "trust_file": true,
-      "note": "Wszystkich lokali 121, w pliku publicznym 112; różnica (9) to lokale sprzedane wewnątrz zarządu – liczone jako sprzedane.",
-      "group": "belcanto"
+      "note": "Sprzedaż Belcanto prowadzi Q3D – brak wykazu umów na dysku. Przyjęto: umowy deweloperskie ≥ 15% PUM (≈1 218 m², ok. 18 mieszkań, spotkanie z Q3D 18.11) i 13 rezerwacji wstępnych (Q3D 25.11). Plik publiczny nie usuwa sprzedanych lokali. Do aktualizacji potrzebny wykaz umów od Q3D.",
+      "group": "belcanto",
+      "manual_sales": {
+        "contracts": 18,
+        "reservations": 13,
+        "as_of": "2026-11-25",
+        "start": "2026-06-24"
+      }
     },
     {
       "id": "dasta-dabska",
@@ -369,22 +375,6 @@
       "group": "nowopark"
     },
     {
-      "id": "imperial-lavie",
-      "name": "Imperial Lavie (Łagiewnicka 41)",
-      "developer": "Imperial Capital",
-      "own": false,
-      "source": "imperial",
-      "match": [],
-      "verify": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/la-vie-house-krakow-podgorze-17541/"
-        ]
-      },
-      "trust_file": true,
-      "group": "nowe-dabie",
-      "total_units": 255
-    },
-    {
       "id": "dd-przystanek-pradnik",
       "name": "Dom Development – Przystanek Prądnik",
       "developer": "Dom Development",
@@ -456,12 +446,10 @@
       "source": "centralnie",
       "match": [],
       "trust_file": true,
-      "note": "Łączna liczba lokali wg pliku dewelopera (241; w sierpniu 221, potem doszły kolejne). Portal podaje 221. Przyjęto plik (decyzja Filipa).",
+      "note": "Plik Spravii zawiera tylko lokale dostępne (sprzedane znikają). Lokali w inwestycji ≥ 302 = 241 dostępnych + 61 sprzedanych od 06.08.2026 (sprzedaży sprzed sierpnia nie widać). Portal podaje 221 – to prawdopodobnie tylko pierwszy etap.",
       "group": "nowopark",
-      "total_units": 241,
-      "quality_ignore": [
-        "pct"
-      ]
+      "total_units": 302,
+      "quality_ignore": []
     },
     {
       "id": "noho-monument",

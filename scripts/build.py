@@ -90,7 +90,7 @@ def apply_external(inv, res, warn):
     res["available"]["count"] = ext[dates[-1]] if dates else None
     res["available"]["area"] = None
     for b in res["available_by_size"].values():
-        b["count"] = None
+        b["n_file"], b["count"] = b["count"], None   # n_file: liczba pozycji w cenniku (do ważenia średnich cen)
     res["external_since"] = dates[0] if dates else None
     res["_ext_span"] = (dates[0], dates[-1]) if dates else None
     drops, ledger = [], []
@@ -136,6 +136,10 @@ def apply_internal(inv, res, cur, warn):
     if not d:
         return
     contracts, reservations = d["contracts"], d["reservations"]
+    pl = ROOT / "data" / "internal" / f"pricelist_{inv['id']}.json"
+    if pl.exists():   # plik publiczny ma błędy (zdublowane pozycje) – bierzemy cennik z biura
+        cur = [[a, p, a * p] for _, a, p in json.loads(pl.read_text("utf-8"))["flats"]]
+        warn.append("Ceny i metraże z cennika biura (" + json.loads(pl.read_text("utf-8"))["source"] + "), bo plik publiczny zawiera zdublowane pozycje.")
     left = [list(u) for u in cur]
     def take(a, p):
         best = None
@@ -239,7 +243,15 @@ def sales_model(inv, res):
     t = {"kind": None, "sold": None, "months": None, "per_month": None, "total": total, "start": None,
          "supply_months": None, "pct_sold": None}
     measured = (not full) and res["snapshots"] >= 8 and not any(w.startswith("Skład oferty") for w in res.get("warnings", []))
-    if inv.get("internal"):
+    ms = inv.get("manual_sales")
+    if ms and total:
+        start, asof = date.fromisoformat(ms["start"]), date.fromisoformat(ms["as_of"])
+        avail = res["available"]["count"] = max(0, total - ms["contracts"] - ms["reservations"])
+        res["reserved"] = {"count": ms["reservations"], "area": None, "avg_ppm2": None}
+        res["sold"]["count"] = ms["contracts"]
+        t.update(kind="internal", sold=ms["contracts"], start=ms["start"], months=round(months(start, asof), 1),
+                 sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
+    elif inv.get("internal"):
         d = json.loads((ROOT / "data" / "internal" / "own_sales.json").read_text("utf-8")).get(inv["id"], {})
         ds = [x[2] for x in d.get("contracts", []) + d.get("reservations", []) if x[2]]
         start = date.fromisoformat(min(ds)) if ds else None
@@ -276,6 +288,8 @@ def sales_model(inv, res):
             # gdy "łącznie" = dostępne w pliku (sprzedane zniknęły z pliku), % nie ma sensu
             t["pct_sold"] = None if (pct == 0 and (t.get("sold") or 0) > 0) else pct
     res["tempo"] = t
+    if (inv.get("internal") or ms) and t.get("start"):
+        res["data_since"] = t["start"]          # dla naszych inwestycji „Dane od” = start sprzedaży
     if inv.get("note"):
         res.setdefault("warnings", []).append(inv["note"])
 

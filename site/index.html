@@ -215,7 +215,7 @@ function renderTable(){
 function renderKpi(){
   const ok = DATA.investments.filter(i=>i.status==='ok');
   const segs=[['small','≤35 m²'],['medium','35–55 m²'],['large','>55 m²']];
-  const wavg=(L,k)=>{ let n=0,sm=0; for(const i of L){ const b=k==='all'?i.available:(i.available_by_size&&i.available_by_size[k]); if(b&&b.count&&b.avg_ppm2){ n+=b.count; sm+=b.count*b.avg_ppm2; } } return n? sm/n : null; };
+  const wavg=(L,k)=>{ let n=0,sm=0; for(const i of L){ const b=k==='all'?i.available:(i.available_by_size&&i.available_by_size[k]); const c=b?(b.count??b.n_file):0; if(b&&c&&b.avg_ppm2){ n+=c; sm+=c*b.avg_ppm2; } } return n? sm/n : null; };
   const agg=L=>{ const tp=L.filter(i=>i.tempo&&i.tempo.per_month!=null); const per=tp.reduce((s,i)=>s+i.tempo.per_month,0); const av=L.reduce((s,i)=>s+(i.available?.count||0),0); const av2=tp.reduce((s,i)=>s+(i.available?.count||0),0); return {n:L.length, nt:tp.length, av, per, sup: per>0?av2/per:null, est: tp.some(i=>i.tempo.kind==='estimated'), star: L.some(i=>i.full_list&&!i.internal)}; };
   const dif=(a,b)=>(a&&b)?`<td class="${a>b?'vwarn':'vok'}">${a>b?'+':''}${f1((a/b-1)*100)}%</td>`:'<td>–</td>';
   let rows='';
