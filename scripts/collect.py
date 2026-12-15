@@ -236,6 +236,18 @@ def debug(key):
     for r in rows[1:3]: print([str(c)[:40] for c in r])
     print("parsed units:", len(units_from_table(rows)))
 
+def rows(key, day):
+    """Wszystkie wiersze pliku (diagnostyka): numer lokalu, rodzaj, metraż, cena."""
+    files = list_files(CFG["sources"][key])
+    d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
+    st, b, _ = fetch(url, timeout=180)
+    rr = read_rows(b, url)
+    print("##", key, d, url, "rows", len(rr) - 1)
+    h = [norm(x) for x in rr[0]]
+    keep = [i for i, x in enumerate(h) if any(k in x for k in ("rodzaj", "nadany przez", "powierzchnia", "cena m", "cena za m", "inwestyc", "budyn", "etap", "adres", "ulica", "nazwa"))][:12]
+    print([rr[0][i][:25] for i in keep])
+    for r in rr[1:]: print([str(r[i])[:22] if i < len(r) else "" for i in keep])
+
 def peek(key, day):
     files = list_files(CFG["sources"][key])
     d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
@@ -331,6 +343,8 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "rows":
+        rows(sys.argv[2], sys.argv[3])
     elif m == "peekall":
         day = sys.argv[2]
         for k in sys.argv[3:]:
