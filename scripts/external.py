@@ -48,9 +48,38 @@ def save(f, d):
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(d, ensure_ascii=False, indent=0), "utf-8")
 
+STATUS = ROOT / "data" / "status"
+CARD = re.compile(r"(Dostępne|Rezerwacja|Sprzedane)\s+[^<>]{0,40}?Mieszkanie nr (\d+)", re.I)
+
+def read_status(inv, conf, today):
+    """Strona inwestycji ze statusem każdego mieszkania (np. Belcanto: /page=N). Zapisuje numery lokali i statusy."""
+    st = {}
+    for n in range(1, conf.get("max_pages", 12) + 1):
+        try:
+            t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get(conf["url_tpl"].format(n=n))))
+        except Exception as e:
+            print(inv["id"], "status !!", n, repr(e)[:80]); break
+        found = {int(m.group(2)): m.group(1).capitalize() for m in CARD.finditer(t)}
+        new = {k: v for k, v in found.items() if k not in st}
+        if not new: break
+        st.update(new)
+    if not st: print(inv["id"], "status: brak odczytu"); return
+    ex = set(conf.get("exclude", []))
+    rec = {"total": len(st),
+           "available": sum(1 for k, v in st.items() if v == "Dostępne"),
+           "reserved": sum(1 for k, v in st.items() if v == "Rezerwacja"),
+           "sold": sum(1 for k, v in st.items() if v == "Sprzedane" and k not in ex),
+           "excluded": len(ex),
+           "sold_nr": sorted(k for k, v in st.items() if v == "Sprzedane" and k not in ex),
+           "reserved_nr": sorted(k for k, v in st.items() if v == "Rezerwacja")}
+    f = STATUS / f"{inv['id']}.json"; s = load(f); s[today] = rec; save(f, s)
+    print(inv["id"], "status", {k: rec[k] for k in ("total", "available", "reserved", "sold")})
+
 def main():
     today = dt.date.today().isoformat()
     for inv in CFG["investments"]:
+        if inv.get("status_site"):
+            read_status(inv, inv["status_site"], today)
         ext, ver = inv.get("external"), inv.get("verify")
         if not ext and not ver: continue
         conf = ext or ver

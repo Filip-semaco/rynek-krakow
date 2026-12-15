@@ -253,13 +253,31 @@ def sales_model(inv, res):
          "supply_months": None, "pct_sold": None}
     measured = (not full) and res["snapshots"] >= 8 and not any(w.startswith("Skład oferty") for w in res.get("warnings", []))
     ms = inv.get("manual_sales")
-    if ms and total:
+    sf = ROOT / "data" / "status" / f"{inv['id']}.json"
+    if inv.get("status_site") and sf.exists():     # status mieszkań ze strony inwestycji
+        sd = json.loads(sf.read_text("utf-8")); d0 = sorted(sd)[-1]; r0 = sd[d0]
+        ms = {"contracts": r0["sold"], "reservations": r0["reserved"], "as_of": d0, "start": inv["status_site"]["start"], "site": r0}
+        hist = sorted(sd)
+        # gdy historia statusów obejmie ≥ 60 dni, tempo liczymy z przyrostu sprzedanych w oknie 180 dni
+        if (date.fromisoformat(d0) - date.fromisoformat(hist[0])).days >= 60:
+            w0 = next(d for d in hist if date.fromisoformat(d) >= date.fromisoformat(d0) - timedelta(days=TEMPO_WINDOW))
+            ms["window"] = (w0, sd[w0]["sold"])
+        res["status_as_of"] = d0
+    if ms and (total or ms.get("site")):
         start, asof = date.fromisoformat(ms["start"]), date.fromisoformat(ms["as_of"])
-        avail = res["available"]["count"] = max(0, total - ms["contracts"] - ms["reservations"])
+        if ms.get("site"):
+            total = ms["site"]["total"] - ms["site"]["excluded"]      # lokale w sprzedaży (bez wyłączonych)
+            avail = res["available"]["count"] = ms["site"]["available"]
+            t["total"] = total
+        else:
+            avail = res["available"]["count"] = max(0, total - ms["contracts"] - ms["reservations"])
         res["reserved"] = {"count": ms["reservations"], "area": None, "avg_ppm2": None}
         res["sold"]["count"] = ms["contracts"]
         t.update(kind="internal", sold=ms["contracts"], start=ms["start"], months=round(months(start, asof), 1),
                  sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
+        if ms.get("window"):
+            w0, s0 = ms["window"]
+            t.update(sold_w=ms["contracts"] - s0, months_w=round(months(date.fromisoformat(w0), asof), 1))
     elif inv.get("internal"):
         d = json.loads((ROOT / "data" / "internal" / "own_sales.json").read_text("utf-8")).get(inv["id"], {})
         ds = [x[2] for x in d.get("contracts", []) + d.get("reservations", []) if x[2]]
@@ -426,6 +444,14 @@ def quality_checks(items):
     except Exception:
         pass
     ign = {x["id"]: set(x.get("quality_ignore", [])) for x in CFG["investments"]}   # znane, zaakceptowane odstępstwa
+    for x in CFG["investments"]:
+        sf = ROOT / "data" / "status" / f"{x['id']}.json"
+        if x.get("status_site"):
+            last_ = sorted(json.loads(sf.read_text("utf-8")))[-1] if sf.exists() else None
+            if not last_ or (today - date.fromisoformat(last_)).days > 7:
+                out.append(f"{x['name']}: brak aktualnego odczytu statusów ze strony (ostatni: {last_}) – sprzedaż może być nieaktualna.")
+        if x.get("manual_sales") and (today - date.fromisoformat(x["manual_sales"]["as_of"])).days > 14:
+            out.append(f"{x['name']}: dane sprzedaży wpisane ręcznie ze stanem z {x['manual_sales']['as_of']} – zaktualizuj.")
     for i in items:
         if i.get("status") != "ok":
             continue
