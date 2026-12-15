@@ -1,70 +1,18 @@
-## nowopark dat 58 pobrane 58 brak pliku 0 zmienione 6
-    ('nowopark', '2026-11-11', 221, 206)
-    ('nowopark', '2026-11-18', 228, 206)
-    ('nowopark', '2026-11-25', 228, 206)
-    ('nowopark', '2026-12-02', 228, 206)
-    ('nowopark', '2026-12-09', 228, 206)
-    ('nowopark', '2026-12-15', 228, 206)
-## nowedabie dat 12 pobrane 12 brak pliku 0 zmienione 5
-    ('nowe-dabie', '2026-11-18', 48, 31)
-    ('nowe-dabie', '2026-11-25', 41, 28)
-    ('nowe-dabie', '2026-12-02', 44, 28)
-    ('nowe-dabie', '2026-12-09', 46, 28)
-    ('nowe-dabie', '2026-12-09', 46, 28)
-    ('nowe-dabie', '2026-12-15', 46, 28)
-## dasta3 dat 67 pobrane 67 brak pliku 0 zmienione 0
-## proins dat 66 pobrane 66 brak pliku 0 zmienione 45
-    ('proins-centralna', '2025-09-15', 119, 104)
-    ('proins-centralna', '2025-09-22', 117, 103)
-    ('proins-centralna', '2025-09-29', 114, 101)
-    ('proins-centralna', '2025-10-06', 114, 101)
-    ('proins-centralna', '2026-07-13', 75, 74)
-    ('proins-centralna', '2026-07-20', 75, 74)
-## symbioza dat 2 pobrane 1 brak pliku 1 zmienione 0
-## atal dat 67 pobrane 67 brak pliku 0 zmienione 63
-    ('atal-zakole', '2025-10-08', 134, 124)
-    ('atal-zakole', '2025-10-15', 131, 121)
-    ('atal-zakole', '2025-10-22', 129, 119)
-    ('atal-zakole', '2025-10-29', 126, 116)
-    ('atal-zakole', '2026-12-09', 115, 110)
-    ('atal-zakole', '2026-12-15', 115, 110)
-## skanska dat 67 pobrane 67 brak pliku 0 zmienione 0
-## noho dat 68 pobrane 68 brak pliku 0 zmienione 11
-    ('noho-mogilska', '2025-09-11', 454, 408)
-    ('noho-mogilska', '2025-09-17', 454, 408)
-    ('noho-mogilska', '2025-09-24', 454, 408)
-    ('noho-mogilska', '2025-11-05', 412, 408)
-    ('noho-mogilska', '2026-11-18', 416, 414)
-    ('noho-mogilska', '2026-11-25', 418, 416)
-## bryksy dat 19 pobrane 19 brak pliku 0 zmienione 6
-    ('bryksy-bluszcz', '2026-11-11', 23, 16)
-    ('bryksy-bluszcz', '2026-11-18', 23, 16)
-    ('bryksy-bluszcz', '2026-11-25', 24, 16)
-    ('bryksy-bluszcz', '2026-12-02', 24, 16)
-    ('bryksy-bluszcz', '2026-12-09', 24, 16)
-    ('bryksy-bluszcz', '2026-12-15', 24, 16)
-## dd dat 68 pobrane 68 brak pliku 0 zmienione 11
-    ('dd-wielicka', '2026-02-03', 101, 82)
-    ('dd-wielicka', '2026-03-03', 93, 79)
-    ('dd-przystanek-pradnik', '2026-05-05', 117, 107)
-    ('dd-wielicka', '2026-05-05', 231, 217)
-    ('dd-przystanek-pradnik', '2026-12-01', 238, 230)
-    ('dd-wielicka', '2026-12-01', 179, 159)
-## cyrino dat 4 pobrane 4 brak pliku 0 zmienione 0
-## develia-sa dat 74 pobrane 74 brak pliku 0 zmienione 0
-## cascada dat 35 pobrane 35 brak pliku 0 zmienione 1
-    ('imperial-cascada', '2026-05-13', 56, 55)
-    ('imperial-cascada', '2026-05-13', 56, 55)
-## belcanto dat 8 pobrane 8 brak pliku 0 zmienione 0
-## centralnie dat 20 pobrane 20 brak pliku 0 zmienione 19
-    ('centralnie-czyzyny', '2026-08-13', 226, 221)
-    ('centralnie-czyzyny', '2026-08-20', 225, 220)
-    ('centralnie-czyzyny', '2026-08-27', 219, 213)
-    ('centralnie-czyzyny', '2026-09-03', 216, 208)
-    ('centralnie-czyzyny', '2026-12-10', 241, 167)
-    ('centralnie-czyzyny', '2026-12-15', 238, 165)
-## monument dat 133 pobrane 133 brak pliku 0 zmienione 1
-    ('noho-monument', '2026-01-23', 137, 136)
-    ('noho-monument', '2026-01-23', 137, 136)
-## bryksy-bronowice dat 38 pobrane 38 brak pliku 0 zmienione 0
-## bryksy-gosz2 dat 38 pobrane 38 brak pliku 0 zmienione 0
+##### https://residenzabelcanto.pl/
+LEN 23153
+COUNT onebutton 0
+COUNT api 1
+## api :: ja Apartamenty Standard Kontekst Galeria Twórcy Kontakt EN Katalog nieruchomości EN Zadzwoń do nas Napisz do nas Biuro sprzedaży sprzedaz@residenzabelcanto.pl + 48 533 808 848 + 48 535 868 838 Apartamenty w centrum Krakowa Kraków · Grzegórzki 
+COUNT dostępn 22
+## dostępn :: ej Piętro - od najniższego Piętro - od najwyższego Numer - od najmniejszego Numer - od największego Dostępne Residenza Belcanto Mieszkanie nr 1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostęp
+## dostępn ::  1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostęp
+## dostępn ::  2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 3 Zapytaj 891 000 zł 20 000 zł /m 2 Powierzchnia 44.55 m 2 + 25.48 m 2 Pokoje 2 pok. Piętro Parter Dostęp
+COUNT rezerwac 16
+## rezerwac ::  zł zł Liczba pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od na
+## rezerwac ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najmniejszych P
+## rezerwac ::  wyświetlania: Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od na
+COUNT sprzedan 14
+## sprzedan ::  pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Po
+## sprzedan :: rtuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od naj
+## sprzedan :: : Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Po
+COUNT json 0
