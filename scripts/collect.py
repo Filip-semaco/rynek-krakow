@@ -244,7 +244,8 @@ def rows(key, day):
     rr = read_rows(b, url)
     print("##", key, d, url, "rows", len(rr) - 1)
     h = [norm(x) for x in rr[0]]
-    keep = [i for i, x in enumerate(h) if any(k in x for k in ("rodzaj", "nadany przez", "powierzchnia", "cena m", "cena za m", "inwestyc", "budyn", "etap", "adres", "ulica", "nazwa"))][:12]
+    print(len(h), "kolumn:", " | ".join(x[:40] for x in h))
+    keep = [i for i, x in enumerate(h) if "siedzib" not in x and "adresu" not in x and any(k in x for k in ("rodzaj", "nadany przez", "powierzchnia", "cena m", "cena za m", "inwestyc", "data"))][:10]
     print([rr[0][i][:25] for i in keep])
     for r in rr[1:]: print([str(r[i])[:22] if i < len(r) else "" for i in keep])
 
