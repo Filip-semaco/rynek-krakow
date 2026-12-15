@@ -237,9 +237,18 @@ def sales_model(inv, res):
     units_total = vd[sorted(vd)[-1]].get("units_total") if (vd and not inv.get("trust_file")) else None
     avail = res["available"]["count"]
     full = bool(inv.get("full_list"))
-    total = inv.get("total_units") or units_total or (meta.get("units") if (full or inv.get("internal")) else None)
+    auto_total = inv.get("total_units") == "auto"
+    total = (None if auto_total else inv.get("total_units")) or units_total or (meta.get("units") if (full or inv.get("internal")) else None)
     def months(a, b):
         return max(1.0, (b - a).days / 30.44)
+    if auto_total and avail is not None:
+        total = avail + res.get("_sold_all", 0)
+    if total and not full and not inv.get("internal") and not inv.get("manual_sales") and avail is not None:
+        floor = avail + res.get("_sold_all", 0)      # dostępne + sprzedane od pierwszej migawki
+        if floor > total:
+            res.setdefault("warnings", []).append(f"Podana liczba lokali ({total}) jest mniejsza niż dostępne + sprzedane od {res['data_since']} ({floor}); przyjęto co najmniej {floor}.")
+            res["_total_fixed"] = (total, floor)
+            total = floor
     t = {"kind": None, "sold": None, "months": None, "per_month": None, "total": total, "start": None,
          "supply_months": None, "pct_sold": None}
     measured = (not full) and res["snapshots"] >= 8 and not any(w.startswith("Skład oferty") for w in res.get("warnings", []))
@@ -333,6 +342,14 @@ def build_investment(inv):
             if len(sold) - len(ns) >= 0.7 * min(len(sold), len(added)):
                 reprice_steps.append((b, len(sold) - len(ns)))
                 sold, added = ns, left_added
+        # ten sam metraż zniknął i pojawił się w tym samym kroku = zmiana ceny/opisu lokalu, nie sprzedaż
+        if sold and added:
+            ls, la = list(sold), []
+            for u in added:
+                k = next((j for j, v in enumerate(ls) if abs(v[0] - u[0]) < 0.011), None)
+                if k is None: la.append(u)
+                else: ls.pop(k)
+            sold, added = ls, la
         if sold or added:
             changed_steps += 1
         # lokal, który zniknął i w ciągu 60 dni wrócił (ta sama powierzchnia) = wycofanie/rezerwacja, nie sprzedaż
@@ -356,6 +373,7 @@ def build_investment(inv):
         ledger += [(b, u) for u in sold]
         history.append({"date": b, "available": len(snaps[b]), "avg_ppm2": wavg(snaps[b]),
                         "sold": len(sold), "added": len(new_added)})
+    res["_sold_all"] = len(ledger)          # sprzedaż netto od pierwszej migawki (do kontroli liczby lokali)
     ledger = [(d, u) for d, u in ledger if d >= REPORT_FROM]   # raport tylko od początku 2026
     res["report_from"] = max(keep[0], REPORT_FROM)
     monthly = defaultdict(lambda: {"count": 0, "area": 0.0, "value": 0.0})
@@ -393,7 +411,7 @@ def build_investment(inv):
     res["warnings"] = warn
     apply_verify(inv, res)
     sales_model(inv, res)
-    for k_ in ("_sold_dates", "_ext_span", "_ext_drops"):
+    for k_ in ("_sold_dates", "_ext_span", "_ext_drops", "_sold_all"):
         res.pop(k_, None)
     return res
 
@@ -417,6 +435,8 @@ def quality_checks(items):
             out.append(f"{n}: ostatni plik z {i['last_date']} ({age} dni temu) – deweloper przestał publikować lub pobieranie zawodzi.")
         if t.get("sold") and t.get("pct_sold") in (0, None) and t.get("kind") != "estimated" and "pct" not in ig:
             out.append(f"{n}: sprzedane {t['sold']}, a % sprzedane = {t.get('pct_sold')} – niespójna liczba lokali w inwestycji.")
+        if i.get("_total_fixed"):
+            out.append(f"{n}: liczba lokali w konfiguracji {i['_total_fixed'][0]} < dostępne + sprzedane {i['_total_fixed'][1]} – zaktualizuj total_units.")
         if t.get("total") and i["available"]["count"] > t["total"]:
             out.append(f"{n}: dostępnych {i['available']['count']} > lokali w inwestycji {t['total']} – popraw total_units.")
         for h in i.get("history", [])[-3:]:

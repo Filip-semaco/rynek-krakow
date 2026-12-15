@@ -446,9 +446,9 @@
       "source": "centralnie",
       "match": [],
       "trust_file": true,
-      "note": "Plik Spravii zawiera tylko lokale dostępne (sprzedane znikają). Lokali w inwestycji ≥ 302 = 241 dostępnych + 61 sprzedanych od 06.08.2026 (sprzedaży sprzed sierpnia nie widać). Portal podaje 221 – to prawdopodobnie tylko pierwszy etap.",
+      "note": "Plik Spravii zawiera tylko lokale dostępne (sprzedane znikają). Lokali w inwestycji = dostępne + sprzedane od 06.08.2026 (minimum; sprzedaży sprzed sierpnia nie widać). Portal podaje 221 – prawdopodobnie tylko pierwszy etap.",
       "group": "nowopark",
-      "total_units": 302,
+      "total_units": "auto",
       "quality_ignore": []
     },
     {

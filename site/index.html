@@ -96,7 +96,7 @@
       <li><b>≈ szacunek</b>: gdy plik dewelopera nie pokazuje, które lokale są sprzedane (cały budynek na liście), albo historia jest zbyt krótka, liczymy: sprzedane ≈ liczba lokali w inwestycji − dostępne; tempo = sprzedane ÷ miesiące od pierwszej ceny w pliku (lub od daty podanej w konfiguracji). To średnia za cały okres, nie rozkład miesięczny. Dla inwestycji z cennikiem całego budynku zapisujemy przy każdym odświeżeniu liczbę lokali dostępnych na portalu; gdy ta historia obejmie 60 dni, ≈ zmienia się automatycznie na tempo z ostatnich 180 dni.</li>
       <li><b>Tempo</b> liczymy jednakowo dla wszystkich tam, gdzie mamy historię: lokale sprzedane w ostatnich 180 dniach ÷ liczba miesięcy tego okresu (krótszy okres, jeśli historia jest krótsza). Wartości z ≈ to średnia od startu sprzedaży, bo dla tych inwestycji nie widać sprzedaży w czasie, więc porównuj je ostrożnie.</li>
       <li><b>Zapas</b> = dostępne lokale ÷ tempo sprzedaży (ile miesięcy zajęłaby sprzedaż obecnej oferty przy dotychczasowym tempie).</li>
-      <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
+      <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali konkurencji = ostatnia cena z cennika przed zniknięciem lokalu z oferty. To nie jest cena transakcyjna: rabaty udzielane poza cennikiem nie są widoczne w żadnym publicznym pliku. Różnica między ceną sprzedanych a ceną oferty wynika głównie z tego, które lokale się sprzedały (np. tańsze duże mieszkania). Dla naszych inwestycji to ceny z umów.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
       <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
       <li><b>Źródło nadrzędne</b>: dla wszystkich inwestycji, których plik zawiera tylko lokale w sprzedaży (czyli poza Dastą, Skanską i Noho), liczby bierzemy z plików dewelopera. Portale służą tylko jako informacja dodatkowa (np. łączna liczba lokali w Bryksach), bez korekty liczb z pliku. Masowe zmiany w pliku (np. nowe zaokrąglenia metrażu i cen w jednym tygodniu) nie są liczone jako sprzedaż.</li>
@@ -137,7 +137,7 @@ const COLS = [
   {k:'s30',    t:'Sprzedane 30 dni', v:i=>(i.tempo&&i.tempo.kind==='estimated')?null:i.sold_last_30d},
   {k:'resv',   t:'Zarezerwowane', v:i=>i.reserved?i.reserved.count:null},
   {k:'ppm',    t:'Śr. zł/m² oferta', v:i=>i.available?.avg_ppm2},
-  {k:'ppms',   t:'Śr. zł/m² sprzedane', v:i=>(i.tempo&&i.tempo.kind==='estimated')?null:i.sold?.avg_ppm2},
+  {k:'ppms',   t:'Śr. zł/m² sprzedanych (ost. cena ofertowa)', v:i=>(i.tempo&&i.tempo.kind==='estimated')?null:i.sold?.avg_ppm2},
   {k:'ver',   t:'Weryfikacja (portal)', v:i=>i.verify?({ok:3,single:2,warn:1,bad:0,none:-1}[i.verify.status]??null):null, g:1},
   {k:'sm',     t:'≤35 m²: zł/m²', v:i=>i.available_by_size?.small.avg_ppm2, g:1, x:1},
   {k:'smc',    t:'szt.', v:i=>i.available_by_size?.small.count, x:1},
@@ -216,7 +216,7 @@ function renderKpi(){
   const ok = DATA.investments.filter(i=>i.status==='ok');
   const segs=[['small','≤35 m²'],['medium','35–55 m²'],['large','>55 m²']];
   const wavg=(L,k)=>{ let n=0,sm=0; for(const i of L){ const b=k==='all'?i.available:(i.available_by_size&&i.available_by_size[k]); const c=b?(b.count??b.n_file):0; if(b&&c&&b.avg_ppm2){ n+=c; sm+=c*b.avg_ppm2; } } return n? sm/n : null; };
-  const agg=L=>{ const tp=L.filter(i=>i.tempo&&i.tempo.per_month!=null); const per=tp.reduce((s,i)=>s+i.tempo.per_month,0); const av=L.reduce((s,i)=>s+(i.available?.count||0),0); const av2=tp.reduce((s,i)=>s+(i.available?.count||0),0); return {n:L.length, nt:tp.length, av, per, sup: per>0?av2/per:null, est: tp.some(i=>i.tempo.kind==='estimated'), star: L.some(i=>i.full_list&&!i.internal)}; };
+  const agg=L=>{ const tp=L.filter(i=>i.tempo&&i.tempo.per_month!=null); const per=tp.reduce((s,i)=>s+i.tempo.per_month,0); const av=L.reduce((s,i)=>s+(i.available?.count||0),0); const av2=tp.reduce((s,i)=>s+(i.available?.count||0),0); const tw=tp.filter(i=>i.tempo.total); const pp=tw.length?100*tw.reduce((s,i)=>s+i.tempo.per_month,0)/tw.reduce((s,i)=>s+i.tempo.total,0):null; return {n:L.length, nt:tp.length, pp, av, per, sup: per>0?av2/per:null, est: tp.some(i=>i.tempo.kind==='estimated'), star: L.some(i=>i.full_list&&!i.internal)}; };
   const dif=(a,b)=>(a&&b)?`<td class="${a>b?'vwarn':'vok'}">${a>b?'+':''}${f1((a/b-1)*100)}%</td>`:'<td>–</td>';
   let rows='';
   for(const g of (DATA.groups||[])){
@@ -228,15 +228,15 @@ function renderKpi(){
     const pm=prices([mine]), pc=prices(comp);
     const cell=v=>`<td>${v?pln(Math.round(v)):'–'}</td>`;
     rows+=`<tr class="ghead"><td colspan="8" style="background:${g.color}">${g.name} vs ${comp.length} konkurentów<span style="font-weight:400;opacity:.9"> – ${comp.map(i=>i.name.replace(/ \(.*\)/,'').replace(/^(Dom Development) – /,'DD ')).join(', ')}</span></td></tr>`;
-    rows+=`<tr class="gr own" style="${rstyle(mine)}"><td><b>${mine.name.replace(/ \(.*\)/,'')}</b> (nasza)</td><td>${fmt(A.av)}</td><td>${A.per?(A.est?'≈ ':'')+f1(A.per):'–'}${wr?`<br><span class="muted small" title="umowy + aktywne rezerwacje, w tym samym okresie">z rezerwacjami: ${f1(wr)}</span>`:''}</td><td>${A.sup==null?'–':(A.est?'≈ ':'')+f1(A.sup)}</td>${pm.map(cell).join('')}</tr>`;
-    rows+=`<tr class="gr" style="--g0:${mix(g.color,0.5)};--g1:${mix(g.color,0.93)};--g2:${mix(g.color,0.86)}"><td>Konkurenci – średnio na inwestycję${C.star?' *':''}</td><td>${fmt(C.av)}</td><td>${C.per?(C.est?'≈ ':'')+f1(C.per/C.nt)+`<br><span class="muted small" title="suma tempa wszystkich konkurentów">razem: ${f1(C.per)}</span>`:'–'}</td><td>${C.sup==null?'–':f1(C.sup)}</td>${pc.map(cell).join('')}</tr>`;
+    rows+=`<tr class="gr own" style="${rstyle(mine)}"><td><b>${mine.name.replace(/ \(.*\)/,'')}</b> (nasza)</td><td>${fmt(A.av)}</td><td>${A.per?(A.est?'≈ ':'')+f1(A.per)+' szt.'+(A.pp!=null?' · '+f1(A.pp)+'%':''):'–'}${wr?`<br><span class="muted small" title="umowy + aktywne rezerwacje, w tym samym okresie">z rezerwacjami: ${f1(wr)}</span>`:''}</td><td>${A.sup==null?'–':(A.est?'≈ ':'')+f1(A.sup)}</td>${pm.map(cell).join('')}</tr>`;
+    rows+=`<tr class="gr" style="--g0:${mix(g.color,0.5)};--g1:${mix(g.color,0.93)};--g2:${mix(g.color,0.86)}"><td>Konkurenci – średnio na inwestycję${C.star?' *':''}</td><td>${fmt(C.av)}</td><td>${C.per?(C.est?'≈ ':'')+f1(C.per/C.nt)+' szt.'+(C.pp!=null?' · '+f1(C.pp)+'%':''):'–'}</td><td>${C.sup==null?'–':f1(C.sup)}</td>${pc.map(cell).join('')}</tr>`;
     rows+=`<tr class="dlt"><td>Nasza cena vs konkurencja</td><td></td><td></td><td></td>${pm.map((v,k)=>dif(v,pc[k])).join('')}</tr>`;
   }
   const rank = ok.filter(i=>i.tempo&&i.tempo.per_month!=null).sort((a,b)=>b.tempo.per_month-a.tempo.per_month).slice(0,6)
     .map(i=>`<li${i.own?' style="font-weight:700"':''}><span class="dot" style="background:${gcol(i)}"></span>${i.name}: ${i.tempo.kind==='estimated'?'≈ ':''}${f1(i.tempo.per_month)} szt./mies.</li>`).join('');
   $('#kpi').innerHTML = `<h2>Podsumowanie: nasze inwestycje na tle ich konkurentów</h2>
-  <div class="scroll"><table class="mini gsum" style="width:100%;min-width:0"><thead><tr><th>Inwestycja</th><th>Dostępne</th><th>Tempo szt./mies.</th><th>Zapas mies.</th><th>Śr. zł/m²</th><th>≤35 m²</th><th>35–55 m²</th><th>&gt;55 m²</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <div class="muted small" style="margin-top:6px">Tempo konkurentów to średnia na jedną inwestycję (do porównania wprost z naszą); pod nią suma wszystkich konkurentów. Dostępne i zapas liczone są dla wszystkich konkurentów razem. Średnie ceny za m² są ważone liczbą dostępnych lokali. * Wśród konkurentów są inwestycje z cennikiem całego budynku (także sprzedane lokale) – ich ceny dotyczą całego cennika, nie tylko dostępnych lokali. Tempo naszych inwestycji to umowy deweloperskie (Belcanto: szacunek), u konkurencji – lokale, które zniknęły z oferty (z rezerwacjami), dlatego porównuj je z liczbą „z rezerwacjami”.</div>
+  <div class="scroll"><table class="mini gsum" style="width:100%;min-width:0"><thead><tr><th>Inwestycja</th><th>Dostępne</th><th>Tempo / mies.<br><span class="muted small" style="font-weight:400">szt. · % inwestycji</span></th><th>Zapas mies.</th><th>Śr. zł/m²</th><th>≤35 m²</th><th>35–55 m²</th><th>&gt;55 m²</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="muted small" style="margin-top:6px">Tempo: sztuki miesięcznie oraz % inwestycji sprzedawany miesięcznie. U konkurentów sztuki to średnia na jedną inwestycję, a % to średnia ważona wielkością inwestycji (suma tempa ÷ suma lokali), więc duże inwestycje nie zawyżają porównania. Dostępne i zapas liczone są dla wszystkich konkurentów razem. Średnie ceny za m² są ważone liczbą dostępnych lokali. * Wśród konkurentów są inwestycje z cennikiem całego budynku (także sprzedane lokale) – ich ceny dotyczą całego cennika, nie tylko dostępnych lokali. Tempo naszych inwestycji to umowy deweloperskie (Belcanto: szacunek), u konkurencji – lokale, które zniknęły z oferty (z rezerwacjami), dlatego porównuj je z liczbą „z rezerwacjami”.</div>
   <div class="charts" style="margin-top:10px"><div><h3>Najszybsza sprzedaż (szt./mies.)</h3><ol class="rank">${rank}</ol>
     <div class="muted small">≈ = szacunek (patrz „Jak czytać te dane”).</div></div></div>`;
 }
@@ -289,7 +289,7 @@ function renderDetail(){
     ${card(fmt(s.count)+(i.sold_pct_pum!=null?` (${String(i.sold_pct_pum).replace('.',',')}% PUM)`:''),i.internal?'umów deweloperskich':'sprzedanych od początku danych')}
     ${i.reserved?card(fmt(i.reserved.count)+` (${String(i.reserved_pct_pum).replace('.',',')}% PUM)`,'umów rezerwacyjnych'):''}
     ${card(pln(a.avg_ppm2)+' zł/m²','średnia cena oferty (cała inwestycja)')}
-    ${card(s.avg_ppm2?pln(s.avg_ppm2)+' zł/m²':'–','średnia cena sprzedanych')}
+    ${card(s.avg_ppm2?pln(s.avg_ppm2)+' zł/m²':'–',i.internal?'średnia cena z umów':'ostatnia cena ofertowa sprzedanych (nie transakcyjna)')}
   </div>
   <div class="cards">${sz('small','małe ≤35 m²')}${sz('medium','średnie 35–55 m²')}${sz('large','duże >55 m²')}</div>
   ${i.verify&&i.verify.status!=='none'?`<p class="small"><b>Weryfikacja z drugim źródłem:</b> <span class="${(VSTAT[i.verify.status]||[''])[0]}">${verTitle(i.verify)}</span> ${(i.verify.parts||[]).map((p,k)=>`<a href="${p.url}" target="_blank" rel="noopener">[portal ${k+1}: ${p.n}]</a>`).join(' ')}${i.verify.status==='bad'?'<br><span class="vbad">Duża rozbieżność – nie opieraj się na liczbie z pliku, dopóki nie wyjaśnimy przyczyny (np. plik zawiera sprzedane lokale albo inny etap).</span>':''}</p>`:(i.verify?`<p class="small muted">Weryfikacja: ${i.verify.note||''}</p>`:'')}
