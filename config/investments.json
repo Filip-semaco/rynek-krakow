@@ -255,8 +255,8 @@
       "match": [],
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 84,
-      "note": "Łącznie 84 lokale (etap II wg rynekpierwotny.pl; Otodom podaje 96)."
+      "total_units": "auto",
+      "note": "Plik Proinsu obejmuje więcej niż etap II (wrzesień 2025: 104 dostępne lokale), więc 84 z portalu było za mało. Lokali w inwestycji = dostępne + sprzedane od 15.09.2025 (minimum)."
     },
     {
       "id": "centralna-vita",
