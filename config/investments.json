@@ -150,6 +150,16 @@
         ".xlsx",
         ".json"
       ]
+    },
+    "mog31": {
+      "kind": "catalog",
+      "url": "https://cyfrowydeweloper.pl/_danegovpl/36/export.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".xml",
+        ".json"
+      ]
     }
   },
   "investments": [
@@ -512,6 +522,22 @@
         "stale",
         "pct"
       ]
+    },
+    {
+      "id": "mogilska-31",
+      "name": "Mogilska 31 (Warimpex, Grzegórzki)",
+      "developer": "Warimpex / Mogilska Office 3",
+      "own": false,
+      "source": "mog31",
+      "match": [],
+      "verify": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/warimpex/mogilska-31-krakow-grzegorzki-20105/"
+        ]
+      },
+      "total_units": 145,
+      "note": "Łącznie 145 lokali wg Otodom (76 dostępnych z 145, 12.2026).",
+      "group": "nowe-dabie"
     }
   ],
   "verify_patterns": [
