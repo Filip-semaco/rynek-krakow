@@ -65,7 +65,7 @@ def units_from_table(rows):
         if is_date: continue
         if ppm2 is None and n.startswith("cena") and not n.startswith("cena lokalu") and re.search(r"\bm ?2\b|1 m|m²", n) and not any(w in n for w in ("pomieszcz", "praw", "części")):
             ppm2 = i; continue
-        if price is None and (n.startswith("cena lokalu") or n.startswith("cena brutto produktu") or n.startswith("cena produktu")) and "uwzględniająca" not in n:
+        if price is None and (n.startswith("cena lokalu") or n.startswith("cena brutto produktu") or n.startswith("cena produktu") or n == "cena nieruchomości") and "uwzględniająca" not in n:
             price = i; continue
         if typ is None and n.startswith("rodzaj") and ("nieruchomości" in n or "produktu" in n) and not any(w in n for w in ("części", "pomieszcz")):
             typ = i; continue
