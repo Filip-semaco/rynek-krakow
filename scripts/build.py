@@ -289,12 +289,15 @@ def sales_model(inv, res):
             t["months"] = round(months(start, last), 1)
             ws = max(start, last - timedelta(days=TEMPO_WINDOW))
             t["sold_w"] = sum(1 for c in d.get("contracts", []) if (not c[2]) or c[2] >= ws.isoformat())
+            t["area_w"] = sum(c[0] for c in d.get("contracts", []) if (not c[2]) or c[2] >= ws.isoformat())
             t["months_w"] = round(months(ws, last), 1)
+            if d.get("pum"): t["total_pum"] = d["pum"]
     elif measured:
         a = max(date.fromisoformat(res["report_from"]), date.fromisoformat(res["data_since"]))
         ws = max(a, last - timedelta(days=TEMPO_WINDOW))
         t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1),
-                 sold_w=sum(1 for d_ in res.get("_sold_dates", []) if d_ > ws.isoformat()), months_w=round(months(ws, last), 1))
+                 sold_w=sum(1 for d_ in res.get("_sold_dates", []) if d_ > ws.isoformat()), months_w=round(months(ws, last), 1),
+                 area_w=sum(a_ for d_, a_ in res.get("_sold_areas", []) if d_ > ws.isoformat()))
     elif full and res.get("_ext_span") and (date.fromisoformat(res["_ext_span"][1]) - date.fromisoformat(res["_ext_span"][0])).days >= EXT_MIN_DAYS:
         # historia dostępności z portalu jest już dość długa: tempo mierzone w tym samym oknie 180 dni co reszta
         e0, e1 = date.fromisoformat(res["_ext_span"][0]), date.fromisoformat(res["_ext_span"][1])
@@ -312,6 +315,19 @@ def sales_model(inv, res):
         t["per_month"] = round(t["sold_w"] / t["months_w"], 1)
         if t["per_month"] > 0 and avail is not None:
             t["supply_months"] = round(avail / t["per_month"], 1)
+        # % PUM inwestycji (etapu) sprzedawany miesięcznie, liczony od CAŁEGO PUM, nie od pozostałej oferty
+        aa = res["available"].get("area"); sa = res["sold"].get("area"); na = avail or 0; ns = res["sold"].get("count") or 0
+        avg_area = ((aa or 0) + (sa or 0)) / (na + ns) if ((aa or sa) and (na + ns)) else None
+        if full or inv.get("status_site") or not avg_area:
+            avg_area = res.get("_avg_area_file") or avg_area   # cennik całego budynku: średni metraż z pliku
+        if total and not t.get("total_pum") and avg_area:
+            t["total_pum"] = round(total * avg_area)          # szacunek: liczba lokali × średni metraż lokalu
+        if inv.get("status_site") and avg_area:
+            t["area_w"] = t["sold_w"] * avg_area
+        if t.get("area_w") is None and avg_area:
+            t["area_w"] = t["sold_w"] * avg_area               # brak metraży sprzedanych: sztuki × średni metraż
+        if t.get("total_pum") and t.get("area_w") is not None:
+            t["pct_pum_month"] = round(100 * t["area_w"] / t["months_w"] / t["total_pum"], 2)
         if total:
             pct = round(100 * max(0, total - avail) / total, 1)   # narastająco od startu sprzedaży (≈)
             # gdy "łącznie" = dostępne w pliku (sprzedane zniknęły z pliku), % nie ma sensu
@@ -364,6 +380,7 @@ def build_investment(inv):
         **base, "status": "ok",
         "data_since": keep[0], "last_date": last, "snapshots": len(keep), "dropped_snapshots": dropped,
         "available": stats(cur), "available_by_size": by_bucket(cur),
+        "_avg_area_file": (sum(u[0] for u in cur) / len(cur)) if cur else None,
     }
     ledger = []          # [(data, jednostka)] sprzedaże netto (po odjęciu lokali, które wróciły do oferty)
     history = [{"date": keep[0], "available": len(snaps[keep[0]]), "avg_ppm2": wavg(snaps[keep[0]])}]
@@ -444,6 +461,7 @@ def build_investment(inv):
     su = [u for _, u in ledger]
     res["sold"] = {**stats(su), "by_size": by_bucket(su), "added_to_offer": added_total, "returned_to_offer": returned_total}
     res["_sold_dates"] = [d for d, _ in ledger]
+    res["_sold_areas"] = [(d, u[0]) for d, u in ledger]
     cutoff = date.fromisoformat(last).toordinal() - 30
     res["sold_last_30d"] = sum(1 for d, _ in ledger if date.fromisoformat(d).toordinal() > cutoff)
     res["monthly"] = [{"month": m, "sold": v["count"],
@@ -472,7 +490,7 @@ def build_investment(inv):
     res["warnings"] = warn
     apply_verify(inv, res)
     sales_model(inv, res)
-    for k_ in ("_sold_dates", "_ext_span", "_ext_drops", "_sold_all"):
+    for k_ in ("_avg_area_file", "_sold_dates", "_sold_areas", "_ext_span", "_ext_drops", "_sold_all"):
         res.pop(k_, None)
     return res
 
