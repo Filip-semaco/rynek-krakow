@@ -1,2 +1,4 @@
 Kontrola jakości 2026-12-16
-Bez uwag.
+- Bryksy Gardenia (Na Błonie 2): brak aktualnego odczytu statusów ze strony (ostatni: None) – sprzedaż może być nieaktualna.
+- Cyrino Trust: brak aktualnego odczytu liczby dostępnych lokali z portalu (ostatni: None).
+- Bryksy Bluszcz etap 2 (Goszczyńskiego): brak aktualnego odczytu liczby dostępnych lokali z portalu (ostatni: None).

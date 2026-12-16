@@ -456,16 +456,13 @@
       "own": false,
       "source": "bryksy",
       "match": [],
-      "verify": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/bryksy/bluszcz-apartamenty-krakow-podgorze-18597/"
-        ]
-      },
       "trust_file": true,
-      "total_units": 75,
-      "note": "Dostępność wg pliku dewelopera (24); portal podaje 37 dostępnych. Łączna liczba lokali 75 (wg portalu), sprzedane ≈ 75 − dostępne.",
+      "total_units": "auto",
+      "note": "Etap 1. Wcześniej przypisane 75 lokali i dane portalu dotyczyły etapu 2 – błąd poprawiony 16.12.2026. Plik Bryksy (voxdeveloper) od sierpnia pokazuje stałe 16 lokali; sprzedaży z niego nie widać, pokazujemy tylko ceny.",
       "group": "nowopark",
-      "family": "bryksy-bluszcz"
+      "family": "bryksy-bluszcz",
+      "no_estimate": true,
+      "full_list": true
     },
     {
       "id": "dd-przystanek-pradnik-etap-1",
@@ -649,11 +646,15 @@
       "source": "bryksy-gosz2",
       "match": [],
       "group": "nowopark",
-      "note": "Bryksy publikuje codziennie (voxdeveloper), ale plik od sierpnia zawiera ten sam cennik 79 lokali bez zmian – sprzedanych nie widać. Pokazujemy tylko ceny.",
+      "note": "Etap 2: 75 mieszkań wg rynekpierwotny.pl (oddanie II kw. 2028). Plik Bryksy (voxdeveloper) zawiera stały cennik – sprzedane nie znikają; dostępność z portalu (portal liczy rezerwacje jako dostępne).",
       "family": "bryksy-bluszcz",
-      "total_units": 79,
+      "total_units": 75,
       "full_list": true,
-      "no_estimate": true
+      "external": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/bryksy/bluszcz-apartamenty-krakow-podgorze-18597/"
+        ]
+      }
     },
     {
       "id": "mogilska-31",
