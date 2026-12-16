@@ -1,32 +1,62 @@
-## https://workflow.bryksy.pl/api/fis/v1/gov/36/otwartedane.xml len 449285 urls 267 miesiące: {'2026-01': 186, '2026-02': 168, '2026-03': 186, '2026-04': 180, '2026-05': 186, '2026-06': 180, '2026-07': 186, '2026-08': 66}
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-06/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-07/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-08/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-09/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-10/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/36/2026-08-11/ceny-ofertowe-mieszkan-dewelopera.csv
-   ext: {'csv': 265, 'org/20': 1, 'pl': 1}
-## https://workflow.bryksy.pl/api/fis/v1/gov/59/otwartedane.xml len 456314 urls 268 miesiące: {'2026-01': 186, '2026-02': 168, '2026-03': 186, '2026-04': 180, '2026-05': 186, '2026-06': 180, '2026-07': 186, '2026-08': 72}
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-07/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-08/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-09/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-10/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-11/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/59/2026-08-12/ceny-ofertowe-mieszkan-dewelopera.csv
-   ext: {'csv': 266, 'org/20': 1, 'pl': 1}
-## https://workflow.bryksy.pl/api/fis/v1/gov/212/otwartedane.xml len 448036 urls 268 miesiące: {'2026-01': 186, '2026-02': 168, '2026-03': 186, '2026-04': 180, '2026-05': 186, '2026-06': 180, '2026-07': 186, '2026-08': 72}
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-07/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-08/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-09/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-10/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-11/ceny-ofertowe-mieszkan-dewelopera.csv
-    https://workflow.bryksy.pl/api/fis/v1/gov/212/2026-08-12/ceny-ofertowe-mieszkan-dewelopera.csv
-   ext: {'csv': 266, 'org/20': 1, 'pl': 1}
-## bryksy len 300490 urls 191 miesiące: {'2026-08': 228, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-b5f4b44d-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-11.csv
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-1e1698f3-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-12.csv
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-b1e2fbb7-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-13.csv
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-bf2ae32e-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-14.csv
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-6ea082c4-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-15.csv
-    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-6fbee7df-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-16.csv
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-1.xml len 426936 urls 260 miesiące: {'2026-05': 186, '2026-06': 180, '2026-07': 186, '2026-08': 186, '2026-09': 180, '2026-10': 186, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-e69a1021-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-df1b15d8-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-ad9f520c-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-2c20526e-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-cd5679de-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-1c7bb74e-1/Historia-cen-mieszkan-deweloper_testowy-testowa-inwestycja-id-1-2026-12-16.csv
+   ext: {'csv': 259, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-2.xml len 307924 urls 191 miesiące: {'2026-08': 228, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-da5e3792-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-56cbb9f7-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-b1c4c5e9-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-04896cd5-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-64fe77d1-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-ffda1c6d-3/Historia-cen-mieszkan-bryksy_goszczynskiego_2_sp_z_o_o-bluszcz-apartamenty-etap-2-id-2-2026-12-16.csv
    ext: {'csv': 190, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml len 209566 urls 127 miesiące: {'2026-08': 114, '2026-09': 180, '2026-10': 186, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-0a981d24-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-6cb4bead-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-67222fc2-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-7079f57a-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-ec580de1-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-77ccab36-4/Historia-cen-mieszkan-bryksy_futuro_sp_z_o_o-futuro-etap-1-id-3-2026-12-16.csv
+   ext: {'csv': 126, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-5.xml len 292230 urls 191 miesiące: {'2026-08': 228, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-42076ea5-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-ec04c954-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-2a8f8334-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-1d708f86-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-96ec834e-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-181eca68-9/Historia-cen-mieszkan-bryksy_przemiarki_sp_z_o_o-przemiarki-16-id-5-2026-12-16.csv
+   ext: {'csv': 190, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-6.xml len 293035 urls 193 miesiące: {'2026-08': 240, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-68748fb1-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-baa109ff-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-9349670b-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-e707d006-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-bcd016a0-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-9ca69121-10/Historia-cen-mieszkan-bryksy_mila_2_sp_z_o_o-kwadrat-etap-2-id-6-2026-12-16.csv
+   ext: {'csv': 192, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-7.xml len 290533 urls 193 miesiące: {'2026-08': 240, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-d9b423cc-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-11.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-321a7ed9-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-12.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-eb59585e-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-13.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-444639d4-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-14.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-f9930652-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-15.csv
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-4a9537f8-11/Historia-cen-mieszkan-bryksy_bronowice_sp_z_o_o-gardenia-id-7-2026-12-16.csv
+   ext: {'csv': 192, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-8.xml len 321775 urls 193 miesiące: {'2026-08': 240, '2026-09': 360, '2026-10': 276, '2026-11': 180, '2026-12': 96}
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261211-d7f1bc9a-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-11
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261212-6a266ae2-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-12
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261213-2c199d6d-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-13
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261214-476dbe5e-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-14
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261215-bbf42da5-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-15
+    https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261216-5e90b374-13/Historia-cen-mieszkan-bryksy_krakovska_spolka_z_ograniczona_odpowiedzialnoscia-krakovska-etap-2-id-8-2026-12-16
+   ext: {'csv': 192, 'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-9.xml len 153 urls 1 miesiące: {}
+    http://www.w3.org/2001/XMLSchema-instance
+   ext: {'org/20': 1}
+## https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-10.xml len 153 urls 1 miesiące: {}
+    http://www.w3.org/2001/XMLSchema-instance
+   ext: {'org/20': 1}
