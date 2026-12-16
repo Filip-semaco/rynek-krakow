@@ -1,5 +1,5 @@
-## proins 2026-12-15 centralna 45
-45 #
-{'loc': 'małopolskie | kraków - grodzki | kraków | kraków | ul. centralna | 51c | 31-586', 'area': 37.28, 'ppm2': 16800.0, 'price': 626304.0, 'pdate': '2026-05-29', 'uid': '1'}
-{'loc': 'małopolskie | kraków - grodzki | kraków | kraków | ul. centralna | 51c | 31-586', 'area': 41.69, 'ppm2': 15800.0, 'price': 658702.0, 'pdate': '2026-05-29', 'uid': '3'}
-{'loc': 'małopolskie | kraków - grodzki | kraków | kraków | ul. centralna | 51c | 31-586', 'area': 42.18, 'ppm2': 15800.0, 'price': 666444.0, 'pdate': '2026-05-29', 'uid': '4'}
+## develia-sa 2026-12-16 centralna vita 254
+254 keys=additional_products,area,area_no,category,floor,last_pr
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12149.16, 'price': 993679.8, 'status': 'wolne', 'uid': 'keys=additional_products,area,area_no,category,floor,last_price_change,price_s2m,price_total_brutto,promotion,status'}
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12599.28, 'price': 1030495.11, 'status': 'wolne', 'uid': 'keys=additional_products,area,area_no,category,floor,last_price_change,price_s2m,price_total_brutto,promotion,status'}
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 32.6, 'ppm2': 15449.4, 'price': 503650.44, 'status': 'wolne', 'uid': 'keys=additional_products,area,area_no,category,floor,last_price_change,price_s2m,price_total_brutto,promotion,status'}
