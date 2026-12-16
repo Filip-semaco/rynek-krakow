@@ -429,7 +429,7 @@ if __name__ == "__main__":
     elif m == "catraw":
         import collections
         for k in sys.argv[2:]:
-            st, b, _ = fetch(CFG["sources"][k]["url"], timeout=120); t = decode(b)
+            st, b, _ = fetch(k if k.startswith("http") else CFG["sources"][k]["url"], timeout=120); t = decode(b)
             urls = re.findall(r"https?://[^<>\s\"']+", t)
             dates = collections.Counter(d[:7] for d in re.findall(r"20\d\d-\d\d-\d\d", t))
             print("##", k, "len", len(t), "urls", len(urls), "miesiące:", dict(sorted(dates.items())[-8:]))
