@@ -106,7 +106,8 @@ def units_from_table(rows):
         if pdc is not None and pdc < len(r):
             mm = re.search(r"(20\d{2})-(\d{2})-(\d{2})", str(r[pdc]))
             if mm: pdate = mm.group(0)
-        out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2), "pdate": pdate})
+        uid = clean(r[idc]) if idc is not None and idc < len(r) else ""
+        out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2), "pdate": pdate, "uid": uid})
     return out
 
 def units_from_json(body):
@@ -171,8 +172,17 @@ def choose(files, have):
     haved = [dt.date.fromisoformat(d) for d in have]
     return [f for f in chosen if not any(abs((dt.date.fromisoformat(f[0]) - h).days) <= 2 for h in haved)]
 
-def matches(inv, loc): 
-    return not inv["match"] or any(m in loc for m in inv["match"])
+def matches(inv, u):
+    """Inwestycja/etap: dopasowanie po lokalizacji (match) i opcjonalnie po identyfikatorze lokalu (match_id: regex)."""
+    loc = u["loc"] if isinstance(u, dict) else u
+    if inv["match"] and not any(m in loc for m in inv["match"]): return False
+    if inv.get("match_id") and isinstance(u, dict):
+        uid = str(u.get("uid", ""))
+        if not re.search(inv["match_id"], uid, re.I): return False
+        if inv.get("id_range"):
+            n = re.search(r"\d+", uid)
+            if not n or not inv["id_range"][0] <= int(n.group()) <= inv["id_range"][1]: return False
+    return True
 
 def load_snap(inv_id):
     p = SNAP / f"{inv_id}.json"
@@ -213,13 +223,13 @@ def main(mode):
                 for d, url, units, err in ex.map(fetch_units, todo):
                     if units is None: errs.append([d, err]); continue
                     for inv in invs:
-                        snaps[inv["id"]][d] = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u["loc"])]
+                        snaps[inv["id"]][d] = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u)]
             for inv in invs:
                 (SNAP / f"{inv['id']}.json").write_text(json.dumps(snaps[inv["id"]], separators=(",", ":")), "utf-8")
             try:
                 d0, u0, un0, e0 = fetch_units(files[-1]); META.mkdir(parents=True, exist_ok=True)
                 for inv in invs:
-                    mu = [u for u in (un0 or []) if matches(inv, u["loc"])]
+                    mu = [u for u in (un0 or []) if matches(inv, u)]
                     pds = sorted(u["pdate"] for u in mu if u.get("pdate"))
                     (META / f"{inv['id']}.json").write_text(json.dumps({"date": d0, "units": len(mu), "first_price": pds[0] if pds else None}), "utf-8")
             except Exception as e: print("meta ERR", key, repr(e)[:80])
@@ -273,7 +283,7 @@ def rebuild(keys):
             for d, url, units, err in ex.map(fetch_units, todo):
                 if units is None: miss.append(d); continue
                 for inv in invs:
-                    new = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u["loc"])]
+                    new = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u)]
                     old = snaps[inv["id"]].get(d)
                     if old is not None and len(old) != len(new): ch.append((inv["id"], d, len(old), len(new)))
                     snaps[inv["id"]][d] = new
@@ -307,6 +317,18 @@ def stages(day):
         pre = collections.Counter(re.split(r"[./ _-]", x)[0][:8] for x in ids if re.search(r"[./ _-]", x))
         print("##", key, d, "lokali", len(ids), "| lokalizacje:", dict(locs.most_common(6)))
         print("   wzorce:", dict(pat.most_common(6)), "| prefiksy:", dict(pre.most_common(12)))
+
+def idgroups(key, match, day):
+    """Grupy identyfikatorów lokali dla inwestycji (match = fragment lokalizacji)."""
+    import collections
+    files = list_files(CFG["sources"][key])
+    d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
+    st, b, _ = fetch(url, timeout=180)
+    units = [u for u in parse_file(b, url) if match in u["loc"] or match in str(u.get("uid", "")).lower()]
+    c = collections.Counter(re.sub(r"\d+$", "#", str(u.get("uid", "")))[:60] for u in units)
+    print("##", key, d, match, len(units))
+    for k, v in sorted(c.items()): print(v, k)
+    for u in units[:3]: print(u)
 
 def peek(key, day):
     files = list_files(CFG["sources"][key])
@@ -403,6 +425,8 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "idgroups":
+        idgroups(sys.argv[2], sys.argv[3].replace("_", " "), sys.argv[4])
     elif m == "stages":
         stages(sys.argv[2])
     elif m == "rebuild":
