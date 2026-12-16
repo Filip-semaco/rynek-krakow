@@ -122,7 +122,7 @@ def units_from_json(body):
             a, p2, pr = num(p.get("area")), num(p.get("price_s2m")), num(p.get("price_total_brutto"))
             if not a or not pr: continue
             if not p2: p2 = pr / a
-            uid = "|".join(f"{k}={p[k]}" for k in ("stage", "etap", "building", "budynek", "investment_stage", "number", "name", "symbol") if p.get(k) not in (None, ""))
+            uid = "|".join(f"{k}={p[k]}" for k in ("stage", "etap", "building", "budynek", "investment_stage", "area_no", "number", "name", "symbol") if p.get(k) not in (None, ""))
             out.append({"loc": base, "area": round(a, 2), "ppm2": round(p2, 2), "price": round(pr, 2), "status": norm(p.get("status", "")), "uid": uid or "keys=" + ",".join(sorted(p))[:120]})
     return out
 
