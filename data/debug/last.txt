@@ -1,7 +1,8 @@
-## develia-sa 2026-12-16 centralna vita 254
-160 area_no=C.#
-92 area_no=D.#
-2 area_no=E.#
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12149.16, 'price': 993679.8, 'status': 'wolne', 'uid': 'area_no=D.012'}
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12599.28, 'price': 1030495.11, 'status': 'wolne', 'uid': 'area_no=D.018'}
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 32.6, 'ppm2': 15449.4, 'price': 503650.44, 'status': 'wolne', 'uid': 'area_no=D.023'}
+## develia-sa dat 74 pobrane 0 brak pliku 74 zmienione 0
+## dd dat 68 pobrane 68 brak pliku 0 zmienione 159
+    ('dd-wielicka-etap-12', '2025-09-03', 124, 0)
+    ('dd-wielicka-etap-12', '2025-09-09', 118, 0)
+    ('dd-wielicka-etap-12', '2025-09-16', 116, 0)
+    ('dd-wielicka-etap-12', '2025-09-23', 109, 0)
+    ('dd-wielicka-etap-11', '2026-12-14', 155, 66)
+    ('dd-wielicka-etap-12', '2026-12-14', 155, 89)
