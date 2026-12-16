@@ -1,2 +1,2 @@
 Kontrola jakości 2026-12-16
-- Cyrino Trust: brak aktualnego odczytu liczby dostępnych lokali z portalu (ostatni: None).
+Bez uwag.
