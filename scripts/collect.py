@@ -266,6 +266,7 @@ def rows(key, day):
     print(len(h), "kolumn:", " | ".join(x[:40] for x in h))
     keep = [i for i, x in enumerate(h) if "siedzib" not in x and "adres" not in x and "lokalizacji" not in x and "geograf" not in x][:12]
     print([rr[0][i][:25] for i in keep])
+    for r in rr[1:3]: print("FULL", [f"{rr[0][i][:30]}={str(r[i])[:25]}" for i in range(len(r))])
     for r in rr[1:]: print([str(r[i])[:22] if i < len(r) else "" for i in keep])
 
 def rebuild(keys):
