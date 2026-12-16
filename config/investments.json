@@ -612,7 +612,14 @@
       "match": [],
       "group": "nowe-dabie",
       "total_units": 139,
-      "note": "Bryksy od sierpnia 2026 publikuje codzienne pliki w nowym systemie (voxdeveloper); stary katalog workflow.bryksy.pl zatrzymał się 11.08. Dane z nowego źródła. Łącznie 139 mieszkań (+8 lokali usługowych)."
+      "note": "Bryksy publikuje codziennie (od 12.08.2026 w systemie voxdeveloper; stary katalog workflow.bryksy.pl zatrzymał się 11.08), ale plik od sierpnia zawiera ten sam cennik 136 z 139 mieszkań – sprzedane lokale z niego nie znikają. Dostępność z portalu rynekpierwotny.pl, tempo szacowane od startu sprzedaży.",
+      "full_list": true,
+      "sales_start": "2026-07-24",
+      "external": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/bryksy/gardenia-krakow-bronowice-20563/"
+        ]
+      }
     },
     {
       "id": "bryksy-bluszcz-2",
@@ -622,9 +629,11 @@
       "source": "bryksy-gosz2",
       "match": [],
       "group": "nowopark",
-      "note": "Bryksy od sierpnia 2026 publikuje w nowym systemie (voxdeveloper); stary katalog zatrzymał się 12.08. Dane z nowego źródła.",
+      "note": "Bryksy publikuje codziennie (voxdeveloper), ale plik od sierpnia zawiera ten sam cennik 79 lokali bez zmian – sprzedanych nie widać. Pokazujemy tylko ceny.",
       "family": "bryksy-bluszcz",
-      "total_units": "auto"
+      "total_units": 79,
+      "full_list": true,
+      "no_estimate": true
     },
     {
       "id": "mogilska-31",
