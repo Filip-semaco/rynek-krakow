@@ -1,8 +1,7 @@
-## interbud-frb 2026-12-16 grzegórzecka 129
-31 IB_WT2-A-#
-96 IB_WT2-B-#
-1 IB_WT2-B-125A
-1 IB_WT2-B-125B
-{'loc': 'małopolskie | kraków | kraków | kraków | grzegórzecka | 67f | 31-559 | 19,964238 | 50,055996', 'area': 144.93, 'ppm2': 35000.0, 'price': 5072550.0, 'pdate': '2026-12-07', 'uid': 'IB_WT2-B-125A'}
-{'loc': 'małopolskie | kraków | kraków | kraków | grzegórzecka | 67f | 31-559 | 19,964238 | 50,055996', 'area': 66.96, 'ppm2': 33500.0, 'price': 2243160.0, 'pdate': '2026-12-07', 'uid': 'IB_WT2-B-125B'}
-{'loc': 'małopolskie | kraków | kraków | kraków | grzegórzecka | 67f | 31-559 | 19,964238 | 50,055996', 'area': 47.24, 'ppm2': 30700.0, 'price': 1450268.0, 'pdate': '2026-12-07', 'uid': 'IB_WT2-A-1'}
+## noho dat 68 pobrane 68 brak pliku 0 zmienione 67
+    ('noho-mogilska-najnowszy', '2025-09-11', 408, 0)
+    ('noho-mogilska-najnowszy', '2025-09-17', 408, 0)
+    ('noho-mogilska-najnowszy', '2025-09-24', 408, 0)
+    ('noho-mogilska-najnowszy', '2025-10-01', 408, 0)
+    ('noho-mogilska-najnowszy', '2026-12-09', 416, 48)
+    ('noho-mogilska-najnowszy', '2026-12-15', 416, 48)
