@@ -1,2 +1,14 @@
-## develia-sa 0 [] []
-## atal 458 [('2025-09-11', 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2025-09-11.xlsx'), ('2025-09-12', 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2025-09-12.xlsx')] [('2026-12-15', 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-15.xlsx'), ('2026-12-16', 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-16.xlsx')]
+## atal dat 67 pobrane 67 brak pliku 0 zmienione 80
+    ('atal-zakole-etap-B', '2025-10-08', 124, 0)
+    ('atal-zakole-etap-B', '2025-10-15', 121, 0)
+    ('atal-zakole-etap-B', '2025-10-22', 119, 0)
+    ('atal-zakole-etap-B', '2025-10-29', 116, 0)
+    ('atal-zakole-etap-A', '2026-12-15', 110, 81)
+    ('atal-zakole-etap-B', '2026-12-15', 110, 29)
+## develia-sa dat 74 pobrane 74 brak pliku 0 zmienione 216
+    ('centralna-vita-budynek-C', '2025-09-16', 193, 0)
+    ('centralna-vita-budynek-D', '2025-09-16', 193, 0)
+    ('centralna-vita-budynek-E', '2025-09-16', 193, 0)
+    ('centralna-vita-budynek-C', '2025-09-19', 192, 0)
+    ('centralna-vita-budynek-D', '2026-12-15', 263, 0)
+    ('centralna-vita-budynek-E', '2026-12-15', 263, 0)
