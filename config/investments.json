@@ -482,8 +482,8 @@
       ],
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 124,
-      "note": "Etap 1.1: 124 lokale wg rynekpierwotny.pl (11.12.2026).",
+      "total_units": 126,
+      "note": "Etap 1.1: portal podaje 124 lokale, w pliku widać co najmniej 126 (dostępne + sprzedane) – przyjęto 126.",
       "match_id": "WIELICKIEJ_1_1_",
       "stage_of": "dd-wielicka"
     },
