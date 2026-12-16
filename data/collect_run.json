@@ -132,6 +132,10 @@
    "noho-mogilska": {
     "snapshots": 68,
     "latest_units": 416
+   },
+   "noho-mogilska-najnowszy": {
+    "snapshots": 68,
+    "latest_units": 48
    }
   }
  },
@@ -328,6 +332,26 @@
    "mogilska-31": {
     "snapshots": 50,
     "latest_units": 85
+   }
+  }
+ },
+ "interbud-frb": {
+  "files": 464,
+  "range": [
+   "2025-09-08",
+   "2026-12-16"
+  ],
+  "todo": 67,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "wislane-tarasy-2-a": {
+    "snapshots": 67,
+    "latest_units": 31
+   },
+   "wislane-tarasy-2-b": {
+    "snapshots": 67,
+    "latest_units": 98
    }
   }
  }
