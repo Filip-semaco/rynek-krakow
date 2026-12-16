@@ -218,7 +218,7 @@ function renderKpi(){
   const dif=(a,b)=>(a&&b)?`<td class="${a>b?'vwarn':'vok'}">${a>b?'+':''}${f1((a/b-1)*100)}%</td>`:'<td>–</td>';
   let rows='';
   for(const g of (DATA.groups||[])){
-    const mine=ok.find(i=>i.id===g.own), comp=ok.filter(i=>i.group===g.id&&!i.own);
+    const mine=ok.find(i=>i.id===g.own), comp=ok.filter(i=>i.group===g.id&&!i.own&&i.summary!==false);
     if(!mine) continue;
     const A=agg([mine]), C=agg(comp);
     const wr = mine.reserved&&mine.tempo&&mine.tempo.months ? ((mine.tempo.sold_w??mine.tempo.sold)+mine.reserved.count)/(mine.tempo.months_w||mine.tempo.months) : null;

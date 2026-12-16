@@ -161,16 +161,6 @@
         ".json"
       ]
     },
-    "interbud": {
-      "kind": "catalog",
-      "url": "https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--14f0cfbe-0e9d-4524-b1ab-ea421d55be6f/harvester-info.xml",
-      "ext": [
-        ".csv",
-        ".xlsx",
-        ".xml",
-        ".json"
-      ]
-    },
     "interbud-frb": {
       "kind": "catalog",
       "url": "https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--43eb403f-b9dd-4ba9-89a7-914142463306/harvester-info.xml",
@@ -422,7 +412,7 @@
     },
     {
       "id": "noho-mogilska",
-      "name": "Noho Mogilska",
+      "name": "Noho Młyny Mogilska – cała inwestycja",
       "developer": "NOHO Investment",
       "own": false,
       "source": "noho",
@@ -437,6 +427,24 @@
         ]
       },
       "group": "belcanto"
+    },
+    {
+      "id": "noho-mogilska-najnowszy",
+      "name": "Noho Młyny Mogilska – najnowszy blok (lokale nr 2700+)",
+      "developer": "NOHO Investment",
+      "own": false,
+      "source": "noho",
+      "match": [],
+      "full_list": true,
+      "group": "belcanto",
+      "match_id": "^\\d+$",
+      "id_range": [
+        2700,
+        99999
+      ],
+      "no_estimate": true,
+      "summary": false,
+      "note": "Najnowszy blok wyodrębniony po numeracji lokali w pliku (nr 2700 i wyższe, ceny od końca 2023). Plik zawiera cały cennik razem ze sprzedanymi lokalami, a portal podaje dostępność tylko dla całej inwestycji, więc dla bloku pokazujemy wyłącznie ceny. Nie wchodzi do podsumowania (jest już w „całej inwestycji”)."
     },
     {
       "id": "bryksy-bluszcz",
@@ -638,6 +646,34 @@
       "total_units": 145,
       "note": "Łącznie 145 lokali wg Otodom (76 dostępnych z 145, 12.2026).",
       "group": "nowe-dabie"
+    },
+    {
+      "id": "wislane-tarasy-2-a",
+      "name": "Wiślane Tarasy 2.0 – budynek A",
+      "developer": "INTER-BUD (F.R.B. INTER-BUD)",
+      "own": false,
+      "source": "interbud-frb",
+      "match": [
+        "grzegórzecka"
+      ],
+      "match_id": "^IB_WT2-A-",
+      "total_units": "auto",
+      "group": "belcanto",
+      "note": "Grzegórzecka 67F, budynek A (identyfikatory IB_WT2-A). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum)."
+    },
+    {
+      "id": "wislane-tarasy-2-b",
+      "name": "Wiślane Tarasy 2.0 – budynek B",
+      "developer": "INTER-BUD (F.R.B. INTER-BUD)",
+      "own": false,
+      "source": "interbud-frb",
+      "match": [
+        "grzegórzecka"
+      ],
+      "match_id": "^IB_WT2-B-",
+      "total_units": "auto",
+      "group": "belcanto",
+      "note": "Grzegórzecka 67F, budynek B (identyfikatory IB_WT2-B). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum)."
     }
   ],
   "verify_patterns": [

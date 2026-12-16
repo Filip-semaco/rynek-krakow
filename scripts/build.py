@@ -350,7 +350,7 @@ def price_changes(snaps, keep):
 
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
-    base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own")), "group": inv.get("group")}
+    base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own")), "group": inv.get("group"), "summary": inv.get("summary", True)}
     if not f.exists():
         return {**base, "status": "brak danych"}
     snaps = json.loads(f.read_text("utf-8"))
