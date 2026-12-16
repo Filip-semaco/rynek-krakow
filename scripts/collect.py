@@ -426,6 +426,15 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "catraw":
+        import collections
+        for k in sys.argv[2:]:
+            st, b, _ = fetch(CFG["sources"][k]["url"], timeout=120); t = decode(b)
+            urls = re.findall(r"https?://[^<>\s\"']+", t)
+            dates = collections.Counter(d[:7] for d in re.findall(r"20\d\d-\d\d-\d\d", t))
+            print("##", k, "len", len(t), "urls", len(urls), "miesiące:", dict(sorted(dates.items())[-8:]))
+            for u in urls[-6:]: print("   ", u[:200])
+            print("   ext:", dict(collections.Counter(re.sub(r".*\.", "", u.split("?")[0])[:6] for u in urls).most_common(8)))
     elif m == "files":
         for k in sys.argv[2:]:
             f = list_files(CFG["sources"][k]); print("##", k, len(f), f[:2], f[-2:])
