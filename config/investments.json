@@ -260,7 +260,7 @@
     },
     {
       "id": "centralna-vita-budynek-C",
-      "name": "Centralna Vita (Develia) – budynek C",
+      "name": "Centralna Vita (Develia) – budynek C, etap IV",
       "developer": "Develia",
       "own": false,
       "source": "develia-sa",
@@ -269,8 +269,8 @@
       ],
       "trust_file": true,
       "group": "nowopark",
-      "total_units": "auto",
-      "note": "Budynek C (w opisie Develii nie przypisany do etapu). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "total_units": 212,
+      "note": "Etap IV (budynek C): 212 mieszkań wg develia.pl (przedsprzedaż od 09.2026).",
       "match_id": "^C\\.",
       "stage_of": "centralna-vita"
     },

@@ -323,6 +323,31 @@ def sales_model(inv, res):
         res.setdefault("warnings", []).append(inv["note"])
 
 
+def price_changes(snaps, keep):
+    """Zmiany cen ofertowych tych samych lokali (ten sam, unikalny w pliku metraż w dwóch kolejnych migawkach).
+    Zwraca miesięcznie: liczbę podwyżek i obniżek oraz ich średnią wielkość w %."""
+    from collections import Counter, defaultdict
+    agg = defaultdict(lambda: {"up": 0, "down": 0, "su": 0.0, "sd": 0.0, "n": 0})
+    for a, b in zip(keep, keep[1:]):
+        ca, cb = Counter(round(u[0], 2) for u in snaps[a]), Counter(round(u[0], 2) for u in snaps[b])
+        pa = {round(u[0], 2): u[1] for u in snaps[a] if ca[round(u[0], 2)] == 1}
+        pb = {round(u[0], 2): u[1] for u in snaps[b] if cb[round(u[0], 2)] == 1}
+        m = agg[b[:7]]
+        for k in pa.keys() & pb.keys():
+            m["n"] += 1
+            ch = pb[k] / pa[k] - 1
+            if ch > 0.002: m["up"] += 1; m["su"] += ch
+            elif ch < -0.002: m["down"] += 1; m["sd"] += ch
+    out = []
+    for mo in sorted(agg):
+        m = agg[mo]
+        if mo < REPORT_FROM[:7]: continue
+        out.append({"month": mo, "up": m["up"], "down": m["down"],
+                    "avg_up": round(100 * m["su"] / m["up"], 1) if m["up"] else None,
+                    "avg_down": round(100 * m["sd"] / m["down"], 1) if m["down"] else None})
+    return out
+
+
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
     base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own")), "group": inv.get("group")}
@@ -344,6 +369,7 @@ def build_investment(inv):
     history = [{"date": keep[0], "available": len(snaps[keep[0]]), "avg_ppm2": wavg(snaps[keep[0]])}]
     added_total = returned_total = changed_steps = 0
     reprice_steps = []
+    withdrawn_steps = []
     for a, b in zip(keep, keep[1:]):
         sold, added = diff(snaps[a], snaps[b])
         # masowa zmiana pliku (np. Lavie 9-16.09: 146 "sprzedanych" i 143 "dodanych" naraz, bo zmieniły się zaokrąglenia
@@ -376,6 +402,11 @@ def build_investment(inv):
             k_ = len(sold) - len(added)
             reprice_steps.append((b, min(len(sold), len(added))))
             sold, added = (sorted(sold)[:k_] if k_ > 0 else []), (sorted(added)[:-k_] if k_ < 0 else [])
+        # jednorazowe zniknięcie dużej części oferty (≥ 10 lokali i ≥ 15% dostępnych, bez nowych pozycji):
+        # traktujemy jako wycofanie lokali z oferty (zmiana etapu/statusu w pliku), nie sprzedaż
+        prev_n = len(snaps[a]) if a in snaps else 0
+        if not inv.get("internal") and len(added) <= 2 and len(sold) >= 10 and prev_n and len(sold) >= 0.15 * prev_n:
+            withdrawn_steps.append((b, len(sold), prev_n)); sold = []
         if sold or added:
             changed_steps += 1
         # lokal, który zniknął i w ciągu 60 dni wrócił (ta sama powierzchnia) = wycofanie/rezerwacja, nie sprzedaż
@@ -428,6 +459,10 @@ def build_investment(inv):
         warn.append("Skład oferty nie zmienia się od początku danych – deweloper może nie usuwać sprzedanych lokali, więc sprzedaż może być niewidoczna.")
     for d_, n_ in (reprice_steps if not (inv.get('full_list') or inv.get('internal')) else []):
         warn.append(f"{d_}: masowa zmiana pozycji w pliku ({n_} lokali zniknęło i pojawiło się ponownie) – potraktowana jako zmiana cennika, nie sprzedaż.")
+    for d_, n_, p_ in withdrawn_steps:
+        warn.append(f"{d_}: z pliku zniknęło naraz {n_} z {p_} lokali – potraktowane jako wycofanie z oferty, nie sprzedaż.")
+    res["withdrawn_steps"] = withdrawn_steps
+    res["price_changes"] = [] if inv.get("internal") else price_changes(snaps, keep)
     if (date.today() - date.fromisoformat(last)).days > 21:
         warn.append("Dane starsze niż 3 tygodnie – deweloper mógł przestać publikować.")
     if inv.get("internal"):
@@ -460,6 +495,12 @@ def quality_checks(items):
                 out.append(f"{x['name']}: brak aktualnego odczytu statusów ze strony (ostatni: {last_}) – sprzedaż może być nieaktualna.")
         if x.get("manual_sales") and (today - date.fromisoformat(x["manual_sales"]["as_of"])).days > 14:
             out.append(f"{x['name']}: dane sprzedaży wpisane ręcznie ze stanem z {x['manual_sales']['as_of']} – zaktualizuj.")
+    for x in CFG["investments"]:
+        if x.get("external") or x.get("full_list"):
+            ef = ROOT / "data" / "external" / f"{x['id']}.json"
+            le = sorted(json.loads(ef.read_text("utf-8")))[-1] if ef.exists() else None
+            if x.get("external") and (not le or (today - date.fromisoformat(le)).days > 7):
+                out.append(f"{x['name']}: brak aktualnego odczytu liczby dostępnych lokali z portalu (ostatni: {le}).")
     for i in items:
         if i.get("status") != "ok":
             continue
@@ -492,6 +533,7 @@ def main():
     (ROOT / "data" / "quality.txt").write_text(f"Kontrola jakości {date.today()}\n" + ("\n".join("- " + x for x in q) if q else "Bez uwag.") + "\n", "utf-8")
     for x in q:
         print("::warning::" + x)
+    out["quality"] = q
     (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf-8")
     for i in items:
         if i["status"] != "ok":
