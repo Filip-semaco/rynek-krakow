@@ -135,20 +135,16 @@
     },
     "bryksy-bronowice": {
       "kind": "catalog",
-      "url": "https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml",
+      "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-7.xml",
       "ext": [
-        ".csv",
-        ".xlsx",
-        ".json"
+        ".csv"
       ]
     },
     "bryksy-gosz2": {
       "kind": "catalog",
-      "url": "https://workflow.bryksy.pl/api/fis/v1/gov/211/otwartedane.xml",
+      "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-2.xml",
       "ext": [
-        ".csv",
-        ".xlsx",
-        ".json"
+        ".csv"
       ]
     },
     "mog31": {
@@ -616,17 +612,7 @@
       "match": [],
       "group": "nowe-dabie",
       "total_units": 139,
-      "note": "Plik dewelopera (Bryksy Bronowice) przestał się aktualizować 11.08.2026 (wtedy 138 lokali), więc dostępność bierzemy z portalu rynekpierwotny (130 z 139), a sprzedaż to szacunek od 24.07.2026 (start cen). Ceny za m² pochodzą z sierpniowego pliku.",
-      "full_list": true,
-      "sales_start": "2026-07-24",
-      "external": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/bryksy/gardenia-krakow-bronowice-20563/"
-        ]
-      },
-      "quality_ignore": [
-        "stale"
-      ]
+      "note": "Bryksy od sierpnia 2026 publikuje codzienne pliki w nowym systemie (voxdeveloper); stary katalog workflow.bryksy.pl zatrzymał się 11.08. Dane z nowego źródła. Łącznie 139 mieszkań (+8 lokali usługowych)."
     },
     {
       "id": "bryksy-bluszcz-2",
@@ -635,14 +621,10 @@
       "own": false,
       "source": "bryksy-gosz2",
       "match": [],
-      "trust_file": true,
       "group": "nowopark",
-      "note": "Etap 2, oddanie II kw. 2028. Plik dewelopera (Bryksy Goszczyńskiego 2) zawiera 1 lokal i przestał się aktualizować 12.08.2026, więc dane są niewiarygodne; łączna liczba lokali nieznana.",
-      "quality_ignore": [
-        "stale",
-        "pct"
-      ],
-      "family": "bryksy-bluszcz"
+      "note": "Bryksy od sierpnia 2026 publikuje w nowym systemie (voxdeveloper); stary katalog zatrzymał się 12.08. Dane z nowego źródła.",
+      "family": "bryksy-bluszcz",
+      "total_units": "auto"
     },
     {
       "id": "mogilska-31",
