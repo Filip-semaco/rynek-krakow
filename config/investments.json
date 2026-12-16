@@ -259,23 +259,52 @@
       "note": "Plik Proinsu obejmuje więcej niż etap II (wrzesień 2025: 104 dostępne lokale), więc 84 z portalu było za mało. Lokali w inwestycji = dostępne + sprzedane od 15.09.2025 (minimum)."
     },
     {
-      "id": "centralna-vita",
-      "name": "Centralna Vita (Develia)",
+      "id": "centralna-vita-budynek-C",
+      "name": "Centralna Vita (Develia) – budynek C",
       "developer": "Develia",
       "own": false,
       "source": "develia-sa",
       "match": [
         "centralna vita"
       ],
-      "verify": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/develia/centralna-vita-krakow-czyzyny-16983/"
-        ]
-      },
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 852,
-      "note": "Łącznie lokali wg Develii: etap I 371 + etap II 191 + etap III 290 = 852 (etap III w budowie, część może jeszcze nie być w sprzedaży, więc % sprzedane może być zaniżony). Liczba orientacyjna."
+      "total_units": "auto",
+      "note": "Budynek C (w opisie Develii nie przypisany do etapu). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "match_id": "^C\\.",
+      "stage_of": "centralna-vita"
+    },
+    {
+      "id": "centralna-vita-budynek-D",
+      "name": "Centralna Vita (Develia) – budynek D, etap III",
+      "developer": "Develia",
+      "own": false,
+      "source": "develia-sa",
+      "match": [
+        "centralna vita"
+      ],
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 290,
+      "note": "Etap III (budynek D): 290 mieszkań wg Develii, oddanie III kw. 2027.",
+      "match_id": "^D\\.",
+      "stage_of": "centralna-vita"
+    },
+    {
+      "id": "centralna-vita-budynek-E",
+      "name": "Centralna Vita (Develia) – budynek E, etap I",
+      "developer": "Develia",
+      "own": false,
+      "source": "develia-sa",
+      "match": [
+        "centralna vita"
+      ],
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 371,
+      "note": "Etap I (budynek E): 371 mieszkań wg Develii.",
+      "match_id": "^E\\.",
+      "stage_of": "centralna-vita"
     },
     {
       "id": "symbioza",
@@ -295,24 +324,36 @@
       "group": "nowopark"
     },
     {
-      "id": "atal-zakole",
-      "name": "Atal Zakole Wisły",
+      "id": "atal-zakole-etap-A",
+      "name": "Atal Zakole Wisły – etap A",
       "developer": "Atal",
       "own": false,
       "source": "atal",
       "match": [
         "na zakolu wisły"
       ],
-      "verify": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-19878/",
-          "https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-20764/"
-        ]
-      },
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 164,
-      "note": "Łącznie 164 lokale (2 etapy wg portalu)."
+      "total_units": "auto",
+      "note": "Budynki A (etap 1). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "match_id": "^A",
+      "stage_of": "atal-zakole"
+    },
+    {
+      "id": "atal-zakole-etap-B",
+      "name": "Atal Zakole Wisły – etap B",
+      "developer": "Atal",
+      "own": false,
+      "source": "atal",
+      "match": [
+        "na zakolu wisły"
+      ],
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": "auto",
+      "note": "Budynki B (etap 2). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "match_id": "^B",
+      "stage_of": "atal-zakole"
     },
     {
       "id": "skanska-mogilska",
@@ -395,8 +436,8 @@
       "group": "nowopark"
     },
     {
-      "id": "dd-przystanek-pradnik",
-      "name": "Dom Development – Przystanek Prądnik",
+      "id": "dd-przystanek-pradnik-etap-1",
+      "name": "Dom Development – Przystanek Prądnik – etap 1",
       "developer": "Dom Development",
       "own": false,
       "source": "dd",
@@ -406,12 +447,31 @@
       ],
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 334,
-      "note": "Łącznie lokali: etap 1 (121) + etap 2 (213) = 334 wg rynekpierwotny.pl (sprawdzone 11.12.2026); bez lokali usługowych."
+      "total_units": 121,
+      "note": "Etap 1: 121 lokali wg rynekpierwotny.pl (11.12.2026).",
+      "match_id": "PRZYSTANEK PRĄDNIK_1_",
+      "stage_of": "dd-przystanek-pradnik"
     },
     {
-      "id": "dd-wielicka",
-      "name": "Dom Development – Osiedle przy Wielickiej",
+      "id": "dd-przystanek-pradnik-etap-2",
+      "name": "Dom Development – Przystanek Prądnik – etap 2",
+      "developer": "Dom Development",
+      "own": false,
+      "source": "dd",
+      "match": [
+        "50.1004",
+        "przystanek pr"
+      ],
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 213,
+      "note": "Etap 2: 213 lokali wg rynekpierwotny.pl (11.12.2026).",
+      "match_id": "PRZYSTANEK PRĄDNIK_2_",
+      "stage_of": "dd-przystanek-pradnik"
+    },
+    {
+      "id": "dd-wielicka-etap-11",
+      "name": "Dom Development – Osiedle przy Wielickiej – etap 1.1",
       "developer": "Dom Development",
       "own": false,
       "source": "dd",
@@ -422,8 +482,28 @@
       ],
       "trust_file": true,
       "group": "nowopark",
-      "total_units": 284,
-      "note": "Łącznie lokali: etap 1.1 (124) + etap 1.2 (160) = 284 wg rynekpierwotny.pl (sprawdzone 11.12.2026)."
+      "total_units": 124,
+      "note": "Etap 1.1: 124 lokale wg rynekpierwotny.pl (11.12.2026).",
+      "match_id": "WIELICKIEJ_1_1_",
+      "stage_of": "dd-wielicka"
+    },
+    {
+      "id": "dd-wielicka-etap-12",
+      "name": "Dom Development – Osiedle przy Wielickiej – etap 1.2",
+      "developer": "Dom Development",
+      "own": false,
+      "source": "dd",
+      "match": [
+        "50.0114",
+        "przy wielickiej",
+        "marii orwid"
+      ],
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 160,
+      "note": "Etap 1.2: 160 lokali wg rynekpierwotny.pl (11.12.2026).",
+      "match_id": "WIELICKIEJ_1_2_",
+      "stage_of": "dd-wielicka"
     },
     {
       "id": "cyrino-trust",
