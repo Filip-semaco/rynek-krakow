@@ -1,5 +1,32 @@
-## develia-sa 2026-12-16 centralna vita 254
-254 
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12149.16, 'price': 993679.8, 'status': 'wolne'}
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12599.28, 'price': 1030495.11, 'status': 'wolne'}
-{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 32.6, 'ppm2': 15449.4, 'price': 503650.44, 'status': 'wolne'}
+## atal 2026-12-16 zakolu 110
+5 A1.0.#
+3 A1.1.#
+1 A1.3.#
+1 A2.0.#
+4 A2.1.#
+4 A2.2.#
+3 A2.3.#
+3 A2.4.#
+5 A3.0.#
+4 A3.1.#
+4 A3.2.#
+4 A3.3.#
+3 A3.4.#
+3 A4.0.#
+4 A4.1.#
+2 A4.2.#
+2 A4.3.#
+1 A4.4.#
+4 A5.0.#
+7 A5.1.#
+6 A5.2.#
+5 A5.3.#
+3 A5.4.#
+5 B1.0.#
+7 B1.1.#
+7 B1.2.#
+5 B1.3.#
+5 B1.4.#
+{'loc': 'małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986145 | 50.051826', 'area': 48.8, 'ppm2': 16189.75, 'price': 790060.0, 'pdate': '2026-05-31', 'uid': 'A1.0.01'}
+{'loc': 'małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986145 | 50.051826', 'area': 50.39, 'ppm2': 16000.0, 'price': 806240.0, 'pdate': '2026-05-31', 'uid': 'A1.0.02'}
+{'loc': 'małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986145 | 50.051826', 'area': 45.39, 'ppm2': 16300.0, 'price': 739857.0, 'pdate': '2026-05-31', 'uid': 'A1.0.03'}
