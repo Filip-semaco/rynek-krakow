@@ -403,7 +403,7 @@ def ds(*ids):
 def search(q):
     from discover import search_api
     seen = set()
-    for x in search_api(q, pages=3):
+    for x in search_api(q.replace("_", " "), pages=3):
         t = x.get("title", "")
         if t and x.get("type") == "common" and not re.search(r"\d{2}[.-]\d{2}[.-]\d{2,4}|\d{4}-\d{2}-\d{2}", t):
             print(x["id"], t[:120], "|", x.get("source_url") or "")
