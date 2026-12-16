@@ -1,6 +1,6 @@
-## dd 2026-12-15 przystanek 221
-40 PRZYSTANEK PRĄDNIK_1_1_D_MK_#
-181 PRZYSTANEK PRĄDNIK_2_1_C_MK_#
-{'loc': '50.100423 | 19.972170', 'area': 43.64, 'ppm2': 14600.0, 'price': 637144.0, 'pdate': '2026-03-18', 'uid': 'PRZYSTANEK PRĄDNIK_1_1_D_MK_15'}
-{'loc': '50.100423 | 19.972170', 'area': 43.97, 'ppm2': 14600.0, 'price': 641962.0, 'pdate': '2026-10-01', 'uid': 'PRZYSTANEK PRĄDNIK_1_1_D_MK_14'}
-{'loc': '50.100423 | 19.972170', 'area': 59.55, 'ppm2': 14600.0, 'price': 869430.0, 'pdate': '2026-11-01', 'uid': 'PRZYSTANEK PRĄDNIK_2_1_C_MK_195'}
+## dd 2026-12-15 przy wielickiej 155
+66 OSIEDLE PRZY WIELICKIEJ_1_1_A_MK_#
+89 OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_#
+{'loc': '50.011451 | 20.004673', 'area': 91.74, 'ppm2': 16500.0, 'price': 1513710.0, 'pdate': '2026-12-01', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_75'}
+{'loc': '50.011451 | 20.004673', 'area': 58.96, 'ppm2': 16500.0, 'price': 972840.0, 'pdate': '2026-03-25', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_3'}
+{'loc': '50.011451 | 20.004673', 'area': 63.32, 'ppm2': 16900.0, 'price': 1070108.0, 'pdate': '2026-03-25', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_64'}
