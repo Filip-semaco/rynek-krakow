@@ -560,7 +560,7 @@
           "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/"
         ],
         "patterns": [
-          "dostępnych:\\s*(\\d+)"
+          "dostępnych\\s*:\\s*(\\d+)"
         ]
       }
     },
