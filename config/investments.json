@@ -282,7 +282,8 @@
       "total_units": 212,
       "note": "Etap IV (budynek C): 212 mieszkań wg develia.pl (przedsprzedaż od 09.2026).",
       "match_id": "^C\\.",
-      "stage_of": "centralna-vita"
+      "stage_of": "centralna-vita",
+      "family": "centralna-vita"
     },
     {
       "id": "centralna-vita-budynek-D",
@@ -298,7 +299,8 @@
       "total_units": 290,
       "note": "Etap III (budynek D): 290 mieszkań wg Develii, oddanie III kw. 2027.",
       "match_id": "^D\\.",
-      "stage_of": "centralna-vita"
+      "stage_of": "centralna-vita",
+      "family": "centralna-vita"
     },
     {
       "id": "centralna-vita-budynek-E",
@@ -314,7 +316,8 @@
       "total_units": 371,
       "note": "Etap I (budynek E): 371 mieszkań wg Develii.",
       "match_id": "^E\\.",
-      "stage_of": "centralna-vita"
+      "stage_of": "centralna-vita",
+      "family": "centralna-vita"
     },
     {
       "id": "symbioza",
@@ -347,7 +350,8 @@
       "total_units": "auto",
       "note": "Budynki A (etap 1). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
       "match_id": "^A",
-      "stage_of": "atal-zakole"
+      "stage_of": "atal-zakole",
+      "family": "atal-zakole"
     },
     {
       "id": "atal-zakole-etap-B",
@@ -363,7 +367,8 @@
       "total_units": "auto",
       "note": "Budynki B (etap 2). Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
       "match_id": "^B",
-      "stage_of": "atal-zakole"
+      "stage_of": "atal-zakole",
+      "family": "atal-zakole"
     },
     {
       "id": "skanska-mogilska",
@@ -426,7 +431,8 @@
           "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)"
         ]
       },
-      "group": "belcanto"
+      "group": "belcanto",
+      "family": "noho-mogilska"
     },
     {
       "id": "noho-mogilska-najnowszy",
@@ -444,7 +450,8 @@
       ],
       "no_estimate": true,
       "summary": false,
-      "note": "Najnowszy blok wyodrębniony po numeracji lokali w pliku (nr 2700 i wyższe, ceny od końca 2023). Plik zawiera cały cennik razem ze sprzedanymi lokalami, a portal podaje dostępność tylko dla całej inwestycji, więc dla bloku pokazujemy wyłącznie ceny. Nie wchodzi do podsumowania (jest już w „całej inwestycji”)."
+      "note": "Najnowszy blok wyodrębniony po numeracji lokali w pliku (nr 2700 i wyższe, ceny od końca 2023). Plik zawiera cały cennik razem ze sprzedanymi lokalami, a portal podaje dostępność tylko dla całej inwestycji, więc dla bloku pokazujemy wyłącznie ceny. Nie wchodzi do podsumowania (jest już w „całej inwestycji”).",
+      "family": "noho-mogilska"
     },
     {
       "id": "bryksy-bluszcz",
@@ -461,7 +468,8 @@
       "trust_file": true,
       "total_units": 75,
       "note": "Dostępność wg pliku dewelopera (24); portal podaje 37 dostępnych. Łączna liczba lokali 75 (wg portalu), sprzedane ≈ 75 − dostępne.",
-      "group": "nowopark"
+      "group": "nowopark",
+      "family": "bryksy-bluszcz"
     },
     {
       "id": "dd-przystanek-pradnik-etap-1",
@@ -478,7 +486,8 @@
       "total_units": 121,
       "note": "Etap 1: 121 lokali wg rynekpierwotny.pl (11.12.2026).",
       "match_id": "PRZYSTANEK PRĄDNIK_1_",
-      "stage_of": "dd-przystanek-pradnik"
+      "stage_of": "dd-przystanek-pradnik",
+      "family": "dd-przystanek-pradnik"
     },
     {
       "id": "dd-przystanek-pradnik-etap-2",
@@ -495,7 +504,8 @@
       "total_units": 213,
       "note": "Etap 2: 213 lokali wg rynekpierwotny.pl (11.12.2026).",
       "match_id": "PRZYSTANEK PRĄDNIK_2_",
-      "stage_of": "dd-przystanek-pradnik"
+      "stage_of": "dd-przystanek-pradnik",
+      "family": "dd-przystanek-pradnik"
     },
     {
       "id": "dd-wielicka-etap-11",
@@ -513,7 +523,8 @@
       "total_units": 126,
       "note": "Etap 1.1: portal podaje 124 lokale, w pliku widać co najmniej 126 (dostępne + sprzedane) – przyjęto 126.",
       "match_id": "WIELICKIEJ_1_1_",
-      "stage_of": "dd-wielicka"
+      "stage_of": "dd-wielicka",
+      "family": "dd-wielicka"
     },
     {
       "id": "dd-wielicka-etap-12",
@@ -531,7 +542,8 @@
       "total_units": 160,
       "note": "Etap 1.2: 160 lokali wg rynekpierwotny.pl (11.12.2026).",
       "match_id": "WIELICKIEJ_1_2_",
-      "stage_of": "dd-wielicka"
+      "stage_of": "dd-wielicka",
+      "family": "dd-wielicka"
     },
     {
       "id": "cyrino-trust",
@@ -629,7 +641,8 @@
       "quality_ignore": [
         "stale",
         "pct"
-      ]
+      ],
+      "family": "bryksy-bluszcz"
     },
     {
       "id": "mogilska-31",
@@ -659,7 +672,8 @@
       "match_id": "^IB_WT2-A-",
       "total_units": "auto",
       "group": "belcanto",
-      "note": "Grzegórzecka 67F, budynek A (identyfikatory IB_WT2-A). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum)."
+      "note": "Grzegórzecka 67F, budynek A (identyfikatory IB_WT2-A). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "family": "wislane-tarasy-2"
     },
     {
       "id": "wislane-tarasy-2-b",
@@ -673,7 +687,8 @@
       "match_id": "^IB_WT2-B-",
       "total_units": "auto",
       "group": "belcanto",
-      "note": "Grzegórzecka 67F, budynek B (identyfikatory IB_WT2-B). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum)."
+      "note": "Grzegórzecka 67F, budynek B (identyfikatory IB_WT2-B). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
+      "family": "wislane-tarasy-2"
     }
   ],
   "verify_patterns": [

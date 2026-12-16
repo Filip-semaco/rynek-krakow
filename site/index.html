@@ -169,11 +169,15 @@ function verBadge(i){
 function renderTable(){
   const items = DATA.investments.slice();
   const c = COLS.find(c=>c.k===SORT.key) || COLS[0];
+  const cmp=(x,y)=>{ if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1;
+    return (c.str ? String(x).localeCompare(String(y),'pl') : x-y) * SORT.dir; };
+  // etapy tej samej inwestycji stoją pod sobą: rodzinę ustawia jej najlepszy etap, etapy wg nazwy
+  const best={}; for(const i of items){ const f=i.family||i.id, v=c.v(i); if(!(f in best) || cmp(v,best[f])<0) best[f]=v; }
   items.sort((a,b)=>{
     const o=rowOrder(a,b); if(o) return o;               // grupy: nasza inwestycja, pod nią jej konkurenci
-    let x=c.v(a), y=c.v(b);
-    if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1;
-    return (c.str ? String(x).localeCompare(String(y),'pl') : x-y) * SORT.dir;
+    const fa=a.family||a.id, fb=b.family||b.id;
+    if(fa!==fb) return cmp(best[fa],best[fb]) || fa.localeCompare(fb);
+    return String(a.name).localeCompare(String(b.name),'pl',{numeric:true});
   });
   const C = cols();
   let h = '<thead><tr>' + C.map(c=>`<th data-k="${c.k}" class="${c.g?'grp':''} ${SORT.key===c.k?'sorted '+(SORT.dir>0?'asc':''):''}">${c.t}</th>`).join('') + '</tr></thead><tbody>';
@@ -311,7 +315,7 @@ function priceChanges(i){
 }
 
 function renderHeat(){
-  const ok = DATA.investments.filter(i=>i.status==='ok').sort((a,b)=>rowOrder(a,b)||String(a.name).localeCompare(b.name,'pl'));
+  const ok = DATA.investments.filter(i=>i.status==='ok').sort((a,b)=>rowOrder(a,b)||String(a.family||a.id).localeCompare(String(b.family||b.id))||String(a.name).localeCompare(b.name,'pl',{numeric:true}));
   const months = [...new Set(ok.flatMap(i=>i.monthly.map(m=>m.month)))].sort().filter(m=>m>=START.slice(0,7)).slice(-16);
   if(!months.length){ $('#heat').innerHTML='<tr><td class="muted">Brak jeszcze danych o sprzedaży.</td></tr>'; return; }
   let max=1; for(const i of ok) for(const m of i.monthly) max=Math.max(max,m.sold);
