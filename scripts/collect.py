@@ -426,6 +426,9 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "files":
+        for k in sys.argv[2:]:
+            f = list_files(CFG["sources"][k]); print("##", k, len(f), f[:2], f[-2:])
     elif m == "idgroups":
         idgroups(sys.argv[2], sys.argv[3].replace("_", " "), sys.argv[4])
     elif m == "stages":

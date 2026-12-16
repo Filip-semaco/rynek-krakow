@@ -1,2 +1,4 @@
 Kontrola jakości 2026-12-16
-Bez uwag.
+- Centralna Vita (Develia) – budynek D, etap III: liczba lokali w konfiguracji 290 < dostępne + sprzedane 707 – zaktualizuj total_units.
+- Centralna Vita (Develia) – budynek E, etap I: liczba lokali w konfiguracji 371 < dostępne + sprzedane 707 – zaktualizuj total_units.
+- Dom Development – Osiedle przy Wielickiej – etap 1.1: liczba lokali w konfiguracji 124 < dostępne + sprzedane 126 – zaktualizuj total_units.
