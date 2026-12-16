@@ -1,15 +1,7 @@
-### bryksy
-6909 Ceny-ofertowe-mieszkań-dewelopera M2 Kupisz U Bryksy sp. z o.o. | 
-6891 Ceny-ofertowe-mieszkań-dewelopera-Bryksy KrakoVska sp. z o.o. | 
-6359 Ceny-ofertowe-mieszkań-dewelopera-Bryksy GOSZCZYŃSKIEGO sp. z o.o. | 
-17827 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/59/otwartedane.xml
-17805 Ceny ofertowe mieszkań dewelopera BRYKSY PRZEMIARKI sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/213/otwartedane.xml
-18516 Ceny ofertowe mieszkań dewelopera BRYKSY KRAKOVSKA sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/36/otwartedane.xml
-19087 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | 
-6528 Ceny-ofertowe-mieszkań-dewelopera-Bryksy PRZEMIARKI sp. z o.o. | 
-24933 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/212/otwartedane.xml
-37283 Ceny ofertowe mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml
-6889 Ceny-ofertowe-mieszkań-dewelopera-Bryksy MIŁA 2 sp. z o.o. | 
-18515 Ceny ofertowe mieszkań dewelopera BRYKSY MIŁA 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/210/otwartedane.xml
-32306 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | 
-34616 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/211/otwartedane.xml
+##### https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml
+LEN 251031
+COUNT 2026-1[0-2] 0
+COUNT downloadURL 0
+COUNT accessURL 0
+COUNT format 1
+## format :: innego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695). The dataset contains information on offer prices of apartments of the developer BRYKSY BRONOWICE sp. z o.o. made available in accordance with art. 19b. ust. 1 Ustawy z d
