@@ -1,40 +1,6 @@
-## nowopark 2026-12-16 lokali 206 | lokalizacje: {'Bp. Piotra Tomickiego/Sołtysowska / X': 228}
-   wzorce: {'9_9b9b9-9bad': 1, '9_9c9-d9b-9c': 1, '9_a9a9-dbd9-': 1, '9_9da9afb-b9': 1, '9_f9ca-9b9-9': 1, '9_b9e9f9-9c9': 1} | prefiksy: {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1, '11': 1, '12': 1}
-## nowedabie 2026-12-16 lokali 28 | lokalizacje: {'Dąbska / X': 46}
-   wzorce: {'9_dc9bf9f-9c': 1, '9_9f9b9-a9-9': 1, '9_9a9ba-ebda': 1, '9_9f9-ff9-9b': 1, '9_9c9ba9e-9f': 1, '9_9f9da-9c9-': 1} | prefiksy: {'1': 1, '2': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1, '11': 1, '12': 1, '13': 1, '14': 1}
-## dasta3 2026-12-16 lokali 130 | lokalizacje: {'Dąbska / 21C': 130}
-   wzorce: {'9': 130} | prefiksy: {}
-## proins 2026-12-15 lokali 45 | lokalizacje: {'ul. Centralna': 45}
-   wzorce: {'9': 45} | prefiksy: {}
-## symbioza 2026-12-15 lokali 1 | lokalizacje: {'ulica Sołtysowska': 15}
-   wzorce: {'': 1} | prefiksy: {}
-## atal 2026-12-16 lokali 5915 | lokalizacje: {'Szybowcowa / X': 451, 'Olimpijska / X': 413, 'Leona Heyki / X': 306, 'Heleny Tadeuszak / 4': 277, 'Korfantego / 85,87,89,91': 264, 'Malachitowa / 2,4,6,8': 260}
-   wzorce: {'A9.9.9': 431, '9.9.9': 375, 'A.9.9.9': 270, 'B9-K9-9-9': 240, '9A.9.9': 218, '9B.9.9': 195} | prefiksy: {'A': 459, '2': 432, 'B': 296, 'C': 256, '3': 237, '1': 200, '4': 156, 'A1': 145, 'A3': 143, '1A': 134, 'D': 133, 'A2': 113}
-## skanska 2026-12-16 lokali 771 | lokalizacje: {'Mogilska / 126': 200, 'Mazowiecka / 21': 167, 'Kozieniecka / X': 153, 'Precyzyjna; Precyzyjna / 4; 6': 80, 'Kozienicka; Kolejowa / 6B; 15': 74, 'Fajansowa; Fajansowa / 5; 3': 63}
-   wzorce: {'MAZ9/A/B9': 98, 'NU9/9A/AA9': 97, 'AM9/B/9BC9': 73, 'MAZ9/A/A9': 69, 'AM9/B/9BB9': 58, 'NU9/9B/BB9': 51} | prefiksy: {'AM1': 200, 'MAZ1': 167, 'NU3': 153, 'PSK5': 80, 'NU2': 74, 'ST1': 63, 'JM6': 33, 'NU1': 1}
-## noho 2026-12-16 lokali 417 | lokalizacje: {'Mogilska / 130,132,134,136': 417}
-   wzorce: {'9': 417} | prefiksy: {}
-## bryksy 2026-12-16 lokali 16 | lokalizacje: {'Goszczyńskiego / 12A': 24}
-   wzorce: {'M9_9c9fc-9a9': 1, 'M9_c9d9-9f9f': 1, 'M9_f9ecba-9-': 1, 'M9_9b9-9b-9c': 1, 'M9_9b9b9f9-9': 1, 'M9_9a9e9-9e9': 1} | prefiksy: {'M5': 1, 'M22': 1, 'M25': 1, 'M46': 1, 'M47': 1, 'M50': 1, 'M51': 1, 'M53': 1, 'M55': 1, 'M56': 1, 'M57': 1, 'M59': 1}
-## dd 2026-12-15 lokali 494 | lokalizacje: {' / ': 341, 'Marii Orwid / 1': 66, 'Rydlówka / 5F': 18, 'Rydlówka / 5D': 16, 'Rydlówka / 5A': 15, 'Rydlówka / 5B': 14}
-   wzorce: {'PRZYSTANEK P': 221, 'OSIEDLE PRZY': 158, 'APARTAMENTY ': 111, '9. ALEJA_9_9': 3, 'GÓRKA NARODO': 1} | prefiksy: {'PRZYSTAN': 221, 'OSIEDLE': 158, 'APARTAME': 111, '29': 3, 'GÓRKA': 1}
-## cyrino 2026-12-16 lokali 46 | lokalizacje: {'Romana Ciesielskiego / X': 46}
-   wzorce: {'M.9_f9bf9e9-': 1, 'M.9_9-9eec-9': 1, 'M.9_9c9cfd-9': 1, 'M.9_a9b9cd9-': 1, 'M.9_e9fd9-9d': 1, 'M.9_d9ba9b9-': 1} | prefiksy: {'M': 46}
-## develia-sa 2026-12-16 lokali 0 | lokalizacje: {}
-   wzorce: {} | prefiksy: {}
-## imperial 2026-12-16 lokali 119 | lokalizacje: {'Łagiewnicka / 41': 119}
-   wzorce: {'9': 119} | prefiksy: {}
-## cascada 2026-12-16 lokali 47 | lokalizacje: {'X / X': 47}
-   wzorce: {'9': 47} | prefiksy: {}
-## belcanto 2026-12-16 lokali 112 | lokalizacje: {'Kordylewskiego / 3': 113}
-   wzorce: {'9': 112} | prefiksy: {}
-## centralnie 2026-12-16 lokali 165 | lokalizacje: {'Centralna / 51E i 51D': 238}
-   wzorce: {'9': 165} | prefiksy: {}
-## monument 2026-12-16 lokali 137 | lokalizacje: {'Józefa Wybickiego / 6': 137}
-   wzorce: {'9': 137} | prefiksy: {}
-## bryksy-bronowice 2026-08-11 lokali 138 | lokalizacje: {'Na Błonie': 138}
-   wzorce: {'M9': 138} | prefiksy: {}
-## bryksy-gosz2 2026-08-12 lokali 47 | lokalizacje: {'Goszczyńskiego': 47}
-   wzorce: {'M9': 45, 'D9': 2} | prefiksy: {}
-## mog31 2026-12-16 lokali 85 | lokalizacje: {'ul. Mogilska / 31-37': 85}
-   wzorce: {'M9': 85} | prefiksy: {}
+## dd 2026-12-15 przystanek 221
+40 PRZYSTANEK PRĄDNIK_1_1_D_MK_#
+181 PRZYSTANEK PRĄDNIK_2_1_C_MK_#
+{'loc': '50.100423 | 19.972170', 'area': 43.64, 'ppm2': 14600.0, 'price': 637144.0, 'pdate': '2026-03-18', 'uid': 'PRZYSTANEK PRĄDNIK_1_1_D_MK_15'}
+{'loc': '50.100423 | 19.972170', 'area': 43.97, 'ppm2': 14600.0, 'price': 641962.0, 'pdate': '2026-10-01', 'uid': 'PRZYSTANEK PRĄDNIK_1_1_D_MK_14'}
+{'loc': '50.100423 | 19.972170', 'area': 59.55, 'ppm2': 14600.0, 'price': 869430.0, 'pdate': '2026-11-01', 'uid': 'PRZYSTANEK PRĄDNIK_2_1_C_MK_195'}
