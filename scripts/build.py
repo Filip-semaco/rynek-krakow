@@ -512,7 +512,7 @@ def quality_checks(items):
             out.append(f"{n}: sprzedane {t['sold']}, a % sprzedane = {t.get('pct_sold')} – niespójna liczba lokali w inwestycji.")
         if i.get("_total_fixed"):
             out.append(f"{n}: liczba lokali w konfiguracji {i['_total_fixed'][0]} < dostępne + sprzedane {i['_total_fixed'][1]} – zaktualizuj total_units.")
-        if t.get("total") and i["available"]["count"] > t["total"]:
+        if t.get("total") and (i["available"]["count"] or 0) > t["total"]:
             out.append(f"{n}: dostępnych {i['available']['count']} > lokali w inwestycji {t['total']} – popraw total_units.")
         for h in i.get("history", [])[-3:]:
             if h.get("sold", 0) > 15 or h.get("added", 0) > 15:
