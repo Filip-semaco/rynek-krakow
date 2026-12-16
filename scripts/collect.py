@@ -427,6 +427,12 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "extstatus":
+        import external
+        for iid in sys.argv[2:]:
+            inv = next(i for i in CFG["investments"] if i["id"] == iid)
+            external.read_status(inv, inv["status_site"], dt.date.today().isoformat())
+            print(open(external.STATUS / f"{iid}.json", encoding="utf-8").read()[-600:])
     elif m == "catraw":
         import collections
         for k in sys.argv[2:]:

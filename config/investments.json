@@ -555,8 +555,17 @@
           "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/"
         ]
       },
-      "note": "W inwestycji jest 46 mieszkań (strona dewelopera i plik); sprzedaż liczona jako 46 − dostępne.",
-      "group": "nowopark"
+      "note": "Plik Trust Investment zawiera cały cennik 46 mieszkań (sprzedane nie znikają). Dostępność ze strony dewelopera („dostępnych: N”).",
+      "group": "nowopark",
+      "full_list": true,
+      "external": {
+        "urls": [
+          "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/"
+        ],
+        "patterns": [
+          "dostępnych:\\s*(\\d+)"
+        ]
+      }
     },
     {
       "id": "imperial-cascada",
@@ -612,13 +621,24 @@
       "match": [],
       "group": "nowe-dabie",
       "total_units": 139,
-      "note": "Bryksy publikuje codziennie (od 12.08.2026 w systemie voxdeveloper; stary katalog workflow.bryksy.pl zatrzymał się 11.08), ale plik od sierpnia zawiera ten sam cennik 136 z 139 mieszkań – sprzedane lokale z niego nie znikają. Dostępność z portalu rynekpierwotny.pl, tempo szacowane od startu sprzedaży.",
+      "note": "Bryksy publikuje codziennie (od 12.08.2026 w systemie voxdeveloper), ale plik zawiera stały cennik – sprzedane lokale z niego nie znikają. Sprzedaż i rezerwacje ze stron mieszkań na bryksy.pl (status każdego mieszkania M1–M139), kontrolnie portal rynekpierwotny.pl.",
       "full_list": true,
       "sales_start": "2026-07-24",
       "external": {
         "urls": [
           "https://rynekpierwotny.pl/oferty/bryksy/gardenia-krakow-bronowice-20563/"
         ]
+      },
+      "status_site": {
+        "mode": "pages",
+        "url_tpl": "https://bryksy.pl/inwestycje/gardenia-mieszkanie-m{n}",
+        "range": [
+          1,
+          139
+        ],
+        "anchor": "M{n} Gardenia",
+        "start": "2026-07-24",
+        "exclude": []
       }
     },
     {

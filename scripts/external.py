@@ -51,21 +51,57 @@ def save(f, d):
 STATUS = ROOT / "data" / "status"
 CARD = re.compile(r"(Dostępne|Rezerwacja|Sprzedane)\s+[^<>]{0,40}?Mieszkanie nr (\d+)", re.I)
 
+def text_of(url):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get(url)))
+
 def read_status(inv, conf, today):
-    """Strona inwestycji ze statusem każdego mieszkania (np. Belcanto: /page=N). Zapisuje numery lokali i statusy."""
-    st = {}
-    for n in range(1, conf.get("max_pages", 12) + 1):
+    """Status mieszkań ze strony dewelopera. Tryby:
+    - domyślny: strony listy z kartami „<status> … Mieszkanie nr N” (Belcanto, /page=N),
+    - "pages": osobna strona każdego mieszkania (url_tpl z {n}, zakres range), status z jej treści (Bryksy),
+    - "count": jedna lista ofert; liczymy wystąpienia słów statusu (Noho Monument: Wolne / Rezerwacja);
+      lokale sprzedane nie są pokazywane, więc sprzedane = liczba lokali w inwestycji − wolne − rezerwacje."""
+    import time
+    mode = conf.get("mode", "cards")
+    if mode == "count":
         try:
-            t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get(conf["url_tpl"].format(n=n))))
+            t = text_of(conf["url"])
         except Exception as e:
-            print(inv["id"], "status !!", n, repr(e)[:80]); break
-        found = {int(m.group(2)): m.group(1).capitalize() for m in CARD.finditer(t)}
-        new = {k: v for k, v in found.items() if k not in st}
-        if not new: break
-        st.update(new)
+            print(inv["id"], "status !!", repr(e)[:80]); return
+        av = len(re.findall(conf["available_word"], t)); rs = len(re.findall(conf["reserved_word"], t))
+        tot = inv.get("total_units")
+        if not av and not rs: print(inv["id"], "status: brak odczytu"); return
+        rec = {"total": tot, "available": av, "reserved": rs, "sold": tot - av - rs, "excluded": 0, "mode": "count"}
+        f = STATUS / f"{inv['id']}.json"; s = load(f); s[today] = rec; save(f, s)
+        print(inv["id"], "status", rec); return
+    st = {}
+    if mode == "pages":
+        rx = re.compile(conf.get("status_regex", r"\b(Dostępne|Zarezerwowane|Sprzedane)\b"))
+        miss = []
+        for n in range(conf["range"][0], conf["range"][1] + 1):
+            try:
+                t = text_of(conf["url_tpl"].format(n=n))
+            except Exception:
+                miss.append(n); continue
+            # status lokalu stoi przy jego nagłówku; bierzemy pierwsze wystąpienie po numerze lokalu
+            k = t.find(conf.get("anchor", "").format(n=n)) if conf.get("anchor") else 0
+            m = rx.search(t, max(k, 0))
+            if m: st[n] = {"Zarezerwowane": "Rezerwacja", "Dostępne": "Dostępne", "Sprzedane": "Sprzedane"}.get(m.group(1), m.group(1))
+            else: miss.append(n)
+            time.sleep(conf.get("delay", 0.3))
+        print(inv["id"], "strony bez statusu:", len(miss), miss[:10])
+    else:
+        for n in range(1, conf.get("max_pages", 12) + 1):
+            try:
+                t = text_of(conf["url_tpl"].format(n=n))
+            except Exception as e:
+                print(inv["id"], "status !!", n, repr(e)[:80]); break
+            found = {int(m.group(2)): m.group(1).capitalize() for m in CARD.finditer(t)}
+            new = {k: v for k, v in found.items() if k not in st}
+            if not new: break
+            st.update(new)
     if not st: print(inv["id"], "status: brak odczytu"); return
     ex = set(conf.get("exclude", []))
-    rec = {"total": len(st),
+    rec = {"total": (inv.get("total_units") if mode == "pages" and isinstance(inv.get("total_units"), int) else len(st)), "read": len(st),
            "available": sum(1 for k, v in st.items() if v == "Dostępne"),
            "reserved": sum(1 for k, v in st.items() if v == "Rezerwacja"),
            "sold": sum(1 for k, v in st.items() if v == "Sprzedane" and k not in ex),
