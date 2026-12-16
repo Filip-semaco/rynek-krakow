@@ -282,6 +282,32 @@ def rebuild(keys):
         print("##", key, "dat", len(dates), "pobrane", len(todo), "brak pliku", len(miss), "zmienione", len(ch), flush=True)
         for c in ch[:4] + ch[-2:]: print("   ", c)
 
+def stages(day):
+    """Dla każdego źródła: lokalizacje i wzorce identyfikatorów lokali (do rozpoznania etapów/budynków)."""
+    import collections
+    for key in CFG["sources"]:
+        try:
+            files = list_files(CFG["sources"][key])
+            d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
+            st, b, _ = fetch(url, timeout=180)
+            rr = read_rows(b, url)
+        except Exception as e:
+            print("##", key, "!!", repr(e)[:100]); continue
+        h = [norm(x) for x in rr[0]]
+        idc = next((i for i, x in enumerate(h) if ("identyfikator lokalu" in x or "nadany przez" in x) and "pomieszcz" not in x), None)
+        tc = next((i for i, x in enumerate(h) if "rodzaj nieruchom" in x), None)
+        sc = [i for i, x in enumerate(h) if re.search(r"(ulica|numer nieruchomo).*(przedsi|inwestyc)", x)]
+        ids, locs = [], collections.Counter()
+        for r in rr[1:]:
+            if tc is not None and tc < len(r) and "mieszk" not in norm(r[tc]): continue
+            if idc is not None and idc < len(r): ids.append(clean(r[idc]))
+            locs[" / ".join(clean(r[i]) for i in sc if i < len(r))[:80]] += 1
+        ids = list(dict.fromkeys(ids))
+        pat = collections.Counter(re.sub(r"\d+", "9", x)[:12] for x in ids)
+        pre = collections.Counter(re.split(r"[./ _-]", x)[0][:8] for x in ids if re.search(r"[./ _-]", x))
+        print("##", key, d, "lokali", len(ids), "| lokalizacje:", dict(locs.most_common(6)))
+        print("   wzorce:", dict(pat.most_common(6)), "| prefiksy:", dict(pre.most_common(12)))
+
 def peek(key, day):
     files = list_files(CFG["sources"][key])
     d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
@@ -377,6 +403,8 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "stages":
+        stages(sys.argv[2])
     elif m == "rebuild":
         rebuild(sys.argv[2:])
     elif m == "rows":
