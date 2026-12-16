@@ -1,6 +1,3 @@
-##### https://workflow.bryksy.pl/api/fis/v1/gov/58/2026-12-15/ceny-ofertowe-mieszkan-dewelopera.csv
-ERR <HTTPError 404: 'Not Found'>
-##### https://workflow.bryksy.pl/api/fis/v1/gov/211/2026-12-15/ceny-ofertowe-mieszkan-dewelopera.csv
-ERR <HTTPError 404: 'Not Found'>
-##### https://workflow.bryksy.pl/api/fis/v1/gov/58/2026-10-01/ceny-ofertowe-mieszkan-dewelopera.csv
-ERR <HTTPError 404: 'Not Found'>
+### bryksy_m2
+### gardenia
+6705 Ceny ofertowe mieszkań Gardenia Deweloper 2025 | 
