@@ -160,6 +160,26 @@
         ".xml",
         ".json"
       ]
+    },
+    "interbud": {
+      "kind": "catalog",
+      "url": "https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--14f0cfbe-0e9d-4524-b1ab-ea421d55be6f/harvester-info.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".xml",
+        ".json"
+      ]
+    },
+    "interbud-frb": {
+      "kind": "catalog",
+      "url": "https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--43eb403f-b9dd-4ba9-89a7-914142463306/harvester-info.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".xml",
+        ".json"
+      ]
     }
   },
   "investments": [
