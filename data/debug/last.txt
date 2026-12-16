@@ -1,6 +1,5 @@
-## dd 2026-12-15 przy wielickiej 155
-66 OSIEDLE PRZY WIELICKIEJ_1_1_A_MK_#
-89 OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_#
-{'loc': '50.011451 | 20.004673', 'area': 91.74, 'ppm2': 16500.0, 'price': 1513710.0, 'pdate': '2026-12-01', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_75'}
-{'loc': '50.011451 | 20.004673', 'area': 58.96, 'ppm2': 16500.0, 'price': 972840.0, 'pdate': '2026-03-25', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_3'}
-{'loc': '50.011451 | 20.004673', 'area': 63.32, 'ppm2': 16900.0, 'price': 1070108.0, 'pdate': '2026-03-25', 'uid': 'OSIEDLE PRZY WIELICKIEJ_1_2_B_MK_64'}
+## develia-sa 2026-12-16 centralna vita 254
+254 
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12149.16, 'price': 993679.8, 'status': 'wolne'}
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 81.79, 'ppm2': 12599.28, 'price': 1030495.11, 'status': 'wolne'}
+{'loc': 'centralna vita gen. romualda traugutta 45 wrocław', 'area': 32.6, 'ppm2': 15449.4, 'price': 503650.44, 'status': 'wolne'}
