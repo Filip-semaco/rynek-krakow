@@ -1,7 +1,8 @@
-## develia-sa dat 74 pobrane 74 brak pliku 0 zmienione 134
-    ('centralna-vita-budynek-E', '2025-09-16', 0, 154)
-    ('centralna-vita-budynek-E', '2025-09-19', 0, 153)
-    ('centralna-vita-budynek-E', '2025-09-23', 0, 151)
-    ('centralna-vita-budynek-E', '2025-09-26', 0, 147)
-    ('centralna-vita-budynek-D', '2026-12-15', 0, 97)
-    ('centralna-vita-budynek-E', '2026-12-15', 0, 2)
+### inter-bud
+7240 Ceny ofertowe mieszkań dewelopera INTER-BUD Developer Sp. z o.o.. | 
+13944 Ceny ofertowe mieszkań dewelopera INTER-BUD Developer Sp. z o.o.. | https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--14f0cfbe-0e9d-4524-b1ab-ea421d55be6f/harvester-info.xml
+7233 Ceny ofertowe mieszkań dewelopera F.R.B. INTER-BUD sp. z o.o. sp. k.. | 
+13941 Ceny ofertowe mieszkań dewelopera F.R.B. INTER-BUD sp. z o.o. sp. k.. | https://dane.rejestr-cen-nieruchomosci.pl/xml-harvester/767542ee-acb8-44e7-88ad-1129638b2fe6--43eb403f-b9dd-4ba9-89a7-914142463306/harvester-info.xml
+### wiślane
+13060 Ceny ofertowe mieszkań dewelopera Wiślany Zakątek Wilk Spółka Komandytowa w 2025 r. | https://wislany-zakatek.pl/wp-content/uploads/raporty/dataset.xml
+27724 Ceny ofertowe mieszkań dewelopera Wiślany Zakątek Wilk Spółka Komandytowa w 2026 r. | https://wislany-zakatek.pl/wp-content/uploads/raporty/dataset.xml
