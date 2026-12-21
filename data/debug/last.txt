@@ -1,2 +1,12 @@
-##### https://api.dane.gov.pl/1.4/datasets/70681
-ERR <HTTPError 404: 'Not Found'>
+##### https://api.dane.gov.pl/1.4/resources/70681
+LEN 2664
+COUNT http 8
+## http :: a": {"relationships": {"dataset": {"data": {"id": "5248", "type": "dataset"}, "links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow"}}, "institution": {"data": {"id": "1378", "type": 
+## http :: ary-bronow"}}, "institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70681", "links": {"self": "https://api.dane.gov.pl/1.4/res
+## http :: ane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70681", "links": {"self": "https://api.dane.gov.pl/1.4/resources/70681,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronowice-sp-z-oo"}, "type": "resource", "attributes": {
+##### https://api.dane.gov.pl/1.4/search?q=3%20Wymiary%20Bronowice
+LEN 29391
+COUNT http 62
+## http :: lationships": {"institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "links": {"self": "https://api.dane.gov.pl/datasets/5248,ceny-ofe
+## http ::  "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "links": {"self": "https://api.dane.gov.pl/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow"}, "attributes": {"source": {}, "visualization_types": 
+## http :: lationships": {"institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}, "dataset": {"data": {"id": "5248", "type": "dataset"}, "links": {"
