@@ -443,7 +443,7 @@ if __name__ == "__main__":
                 for r in data:
                     a = r.get("attributes", {})
                     out.append((a.get("data_date") or a.get("created", "")[:10], a.get("modified", "")[:10], a.get("title", "")[:70], a.get("format"), a.get("link") or a.get("file_url") or a.get("download_url")))
-                if len(data) < 100: break
+                if not data: break
                 page += 1
             out.sort()
             print("##", dsid, "zasobów", len(out))
