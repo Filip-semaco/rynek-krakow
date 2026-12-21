@@ -80,24 +80,7 @@
   }
  },
  "atal": {
-  "files": 463,
-  "range": [
-   "2025-09-11",
-   "2026-12-21"
-  ],
-  "todo": 0,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "atal-zakole-etap-A": {
-    "snapshots": 68,
-    "latest_units": 81
-   },
-   "atal-zakole-etap-B": {
-    "snapshots": 68,
-    "latest_units": 29
-   }
-  }
+  "error": "ParseError('mismatched tag: line 93, column 2')"
  },
  "skanska": {
   "files": 468,
@@ -256,20 +239,7 @@
   }
  },
  "centralnie": {
-  "files": 143,
-  "range": [
-   "2026-08-01",
-   "2026-12-21"
-  ],
-  "todo": 0,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "centralnie-czyzyny": {
-    "snapshots": 40,
-    "latest_units": 164
-   }
-  }
+  "error": "ParseError('mismatched tag: line 93, column 2')"
  },
  "monument": {
   "files": 468,
@@ -361,7 +331,7 @@
    "2025-09-09",
    "2026-12-21"
   ],
-  "todo": 67,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
