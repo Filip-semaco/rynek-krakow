@@ -1,2 +1,2 @@
-## belcanto 2026-12-20 112
-112 małopolskie | krakowski | kraków | kraków | kordylewskiego | 3 | 31-542 | 19.962090 | 50.059852
+##### https://api.dane.gov.pl/1.4/datasets/70681
+ERR <HTTPError 404: 'Not Found'>
