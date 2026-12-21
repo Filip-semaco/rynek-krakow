@@ -433,6 +433,18 @@ if __name__ == "__main__":
             inv = next(i for i in CFG["investments"] if i["id"] == iid)
             external.read_status(inv, inv["status_site"], dt.date.today().isoformat())
             print(open(external.STATUS / f"{iid}.json", encoding="utf-8").read()[-600:])
+    elif m == "rawhtml":
+        # surowy HTML: linki i identyfikatory przydatne do znalezienia źródła danych
+        for u in sys.argv[2:]:
+            try:
+                st, b, _ = fetch(u, timeout=120); t = decode(b)
+            except Exception as e:
+                print("##", u, "!!", repr(e)[:120]); continue
+            print("##", u, "len", len(t))
+            for x in sorted(set(re.findall(r"(?:https?:)?//[^\s\"'<>()]+", t))):
+                if not re.search(r"\.(png|jpe?g|webp|svg|woff2?|ico|gif)(\?|$)", x): print("  L", x[:220])
+            for x in sorted(set(re.findall(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", t)))[:20]: print("  U", x)
+            for x in sorted(set(re.findall(r"[\"'](/[a-z0-9_\-/]*(?:api|integration|price|cen|gov|json|xml|csv)[a-z0-9_\-/.?=&]*)[\"']", t, re.I)))[:40]: print("  P", x[:200])
     elif m == "catraw":
         import collections
         for k in sys.argv[2:]:
