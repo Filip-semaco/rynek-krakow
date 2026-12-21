@@ -88,9 +88,10 @@ def read_status(inv, conf, today):
         mp = {"Wolne": "Dostępne", "Rezerwacja": "Rezerwacja", "Sprzedane": "Sprzedane"}
         st = {k: mp.get(v[1], v[1]) for k, v in units.items()}
         # migawka cen (lokale w ofercie: wolne + rezerwacje) dla inwestycji bez pliku jawności cen
-        snapf = ROOT / "data" / "snapshots" / f"{inv['id']}.json"; sn = load(snapf)
-        sn[today] = [[a, p2, pr] for a, stt, pr, p2 in units.values() if mp.get(stt) != "Sprzedane"]
-        save(snapf, sn)
+        if inv.get("source") == "site":    # tylko gdy deweloper nie ma pliku jawności cen
+            snapf = ROOT / "data" / "snapshots" / f"{inv['id']}.json"; sn = load(snapf)
+            sn[today] = [[a, p2, pr] for a, stt, pr, p2 in units.values() if mp.get(stt) != "Sprzedane"]
+            save(snapf, sn)
     elif mode == "pages":
         rx = re.compile(conf.get("status_regex", r"\b(Dostępne|Zarezerwowane|Sprzedane)\b"))
         miss = []
