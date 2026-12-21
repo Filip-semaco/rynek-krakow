@@ -1,17 +1,10 @@
 ##### https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice
 LEN 36637
-COUNT transparent 0
-COUNT onebutton 0
-COUNT prices 0
-COUNT Wolne 224
-## Wolne :: : Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba poko
-## Wolne :: A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od największej Piętro - od naj
-## Wolne :: : Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba poko
-COUNT Rezerwacja 44
-## Rezerwacja :: nwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmni
-## Rezerwacja ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od największej Piętro 
-## Rezerwacja :: nwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmni
-COUNT Sprzedane 12
-## Sprzedane :: d A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczb
-## Sprzedane ::  - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od najwię
-## Sprzedane :: d A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczb
+COUNT m² 244
+## m² :: ymiary Bronowice 2 Pokoje 43.47 m 2 Parter Wolne Zobacz Skontaktuj się z nami 695 520 zł 16 000 zł /m² Historia ceny 3 Wymiary Bronowice A M.A06 0 2 43.47 m 2 Wolne 695 520.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A07 3 Wymiary Bronowic
+## m² :: 00 zł /m² Historia ceny 3 Wymiary Bronowice A M.A06 0 2 43.47 m 2 Wolne 695 520.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A07 3 Wymiary Bronowice 2 Pokoje 43.63 m 2 Parter Wolne Zobacz Skontaktuj się z nami 698 080 zł 16 000 zł /m² Histo
+## m² :: ymiary Bronowice 2 Pokoje 43.63 m 2 Parter Wolne Zobacz Skontaktuj się z nami 698 080 zł 16 000 zł /m² Historia ceny 3 Wymiary Bronowice A M.A07 0 2 43.63 m 2 Wolne 698 080.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A08 3 Wymiary Bronowic
+COUNT Klatka 12
+## Klatka :: na zł zł Liczba pokoi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejsz
+## Klatka :: oi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - 
+## Klatka ::  m 2 m 2 Liczba pokoi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejsz
