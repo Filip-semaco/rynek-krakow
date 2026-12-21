@@ -74,7 +74,24 @@ def read_status(inv, conf, today):
         f = STATUS / f"{inv['id']}.json"; s = load(f); s[today] = rec; save(f, s)
         print(inv["id"], "status", rec); return
     st = {}
-    if mode == "pages":
+    if mode == "regex":
+        # jedna strona z listą lokali: identyfikator, metraż, status, cena, cena za m² (Q3D Locum)
+        try:
+            t = text_of(conf["url"])
+        except Exception as e:
+            print(inv["id"], "status !!", repr(e)[:80]); return
+        num = lambda x: float(x.replace(" ", "").replace(",", "."))
+        units = {}
+        for m in re.finditer(conf["regex"], t):
+            units[m.group("id")] = (num(m.group("area")), m.group("status"), num(m.group("price")), num(m.group("ppm2")))
+        if not units: print(inv["id"], "status: brak odczytu"); return
+        mp = {"Wolne": "Dostępne", "Rezerwacja": "Rezerwacja", "Sprzedane": "Sprzedane"}
+        st = {k: mp.get(v[1], v[1]) for k, v in units.items()}
+        # migawka cen (lokale w ofercie: wolne + rezerwacje) dla inwestycji bez pliku jawności cen
+        snapf = ROOT / "data" / "snapshots" / f"{inv['id']}.json"; sn = load(snapf)
+        sn[today] = [[a, p2, pr] for a, stt, pr, p2 in units.values() if mp.get(stt) != "Sprzedane"]
+        save(snapf, sn)
+    elif mode == "pages":
         rx = re.compile(conf.get("status_regex", r"\b(Dostępne|Zarezerwowane|Sprzedane)\b"))
         miss = []
         for n in range(conf["range"][0], conf["range"][1] + 1):
@@ -101,6 +118,7 @@ def read_status(inv, conf, today):
             st.update(new)
     if not st: print(inv["id"], "status: brak odczytu"); return
     ex = set(conf.get("exclude", []))
+    st = {(int(re.sub(r"\D", "", str(k)) or 0) if mode != "regex" else k): v for k, v in st.items()}
     rec = {"total": (inv.get("total_units") if mode == "pages" and isinstance(inv.get("total_units"), int) else len(st)), "read": len(st),
            "available": sum(1 for k, v in st.items() if v == "Dostępne"),
            "reserved": sum(1 for k, v in st.items() if v == "Rezerwacja"),

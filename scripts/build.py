@@ -266,7 +266,8 @@ def sales_model(inv, res):
             ms["window"] = (w0, sd[w0]["sold"])
         res["status_as_of"] = d0
     if ms and (total or ms.get("site")):
-        start, asof = date.fromisoformat(ms["start"]), date.fromisoformat(ms["as_of"])
+        asof = date.fromisoformat(ms["as_of"])
+        start = date.fromisoformat(ms["start"]) if ms.get("start") else None
         if ms.get("site"):
             total = ms["site"]["total"] - ms["site"]["excluded"]      # lokale w sprzedaży (bez wyłączonych)
             avail = res["available"]["count"] = ms["site"]["available"]
@@ -275,9 +276,11 @@ def sales_model(inv, res):
             avail = res["available"]["count"] = max(0, total - ms["contracts"] - ms["reservations"])
         res["reserved"] = {"count": ms["reservations"], "area": None, "avg_ppm2": None}
         res["sold"]["count"] = ms["contracts"]
-        t.update(kind="internal", sold=ms["contracts"], start=ms["start"], months=round(months(start, asof), 1),
-                 sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
+        if start:
+            t.update(kind="internal", sold=ms["contracts"], start=ms["start"], months=round(months(start, asof), 1),
+                     sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
         if ms.get("window"):
+            t.update(kind="internal", sold=ms["contracts"], start=ms["window"][0])
             w0, s0 = ms["window"]
             t.update(sold_w=ms["contracts"] - s0, months_w=round(months(date.fromisoformat(w0), asof), 1))
     elif inv.get("internal"):

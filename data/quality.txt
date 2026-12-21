@@ -1,2 +1,2 @@
-Kontrola jakości 2026-12-16
-Bez uwag.
+Kontrola jakości 2026-12-21
+- 3 Wymiary Bronowice (Q3D Locum): brak aktualnego odczytu statusów ze strony (ostatni: None) – sprzedaż może być nieaktualna.

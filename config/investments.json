@@ -701,6 +701,23 @@
       "group": "belcanto",
       "note": "Grzegórzecka 67F, budynek B (identyfikatory IB_WT2-B). Segment premium: ceny ok. 30–35 tys. zł/m². Liczba lokali = dostępne + sprzedane od początku danych (minimum).",
       "family": "wislane-tarasy-2"
+    },
+    {
+      "id": "q3d-3-wymiary-bronowice",
+      "name": "3 Wymiary Bronowice (Q3D Locum)",
+      "developer": "3 Wymiary Bronowice sp. z o.o. (Q3D)",
+      "own": false,
+      "source": "site",
+      "match": [],
+      "group": "nowopark",
+      "status_site": {
+        "mode": "regex",
+        "url": "https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice",
+        "regex": "(?P<id>M\\.[A-Z]\\d+) \\d+ \\d+ (?P<area>\\d+[.,]\\d+) m 2 (?P<status>Wolne|Rezerwacja|Sprzedane) (?P<price>\\d[\\d ]*[.,]\\d\\d) zł (?P<ppm2>\\d[\\d ]*[.,]\\d\\d) zł",
+        "start": null,
+        "exclude": []
+      },
+      "note": "ul. Stelmachów, Bronowice; 3 budynki (A, B, C). Deweloper nie ma jeszcze pliku jawności cen na dane.gov.pl (zbiór 70681 bez zasobów, 21.12.2026) – ceny, metraże i statusy (wolne / rezerwacja / sprzedane) ze strony q3dlocum.pl, odczyt 2× w tygodniu. Tempo pojawi się po zebraniu historii (60 dni)."
     }
   ],
   "verify_patterns": [
