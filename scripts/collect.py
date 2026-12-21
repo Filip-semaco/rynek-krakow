@@ -202,7 +202,10 @@ def main(mode):
     for key, src in CFG["sources"].items():
         invs = [i for i in CFG["investments"] if i["source"] == key]
         if not invs and mode == "run": continue
-        files = list_files(src)
+        try:
+            files = list_files(src)
+        except Exception as e:      # jeden uszkodzony katalog nie może zatrzymać całej aktualizacji
+            log[key] = {"error": repr(e)[:200]}; print(key, "BŁĄD KATALOGU", repr(e)[:120], flush=True); continue
         rec = {"files": len(files), "range": [files[0][0], files[-1][0]] if files else None}
         if not files: log[key] = rec; print(key, "BRAK PLIKÓW", flush=True); continue
         if mode == "locations":
