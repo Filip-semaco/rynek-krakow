@@ -1,10 +1,28 @@
-##### https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice
-LEN 36637
-COUNT m² 244
-## m² :: ymiary Bronowice 2 Pokoje 43.47 m 2 Parter Wolne Zobacz Skontaktuj się z nami 695 520 zł 16 000 zł /m² Historia ceny 3 Wymiary Bronowice A M.A06 0 2 43.47 m 2 Wolne 695 520.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A07 3 Wymiary Bronowic
-## m² :: 00 zł /m² Historia ceny 3 Wymiary Bronowice A M.A06 0 2 43.47 m 2 Wolne 695 520.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A07 3 Wymiary Bronowice 2 Pokoje 43.63 m 2 Parter Wolne Zobacz Skontaktuj się z nami 698 080 zł 16 000 zł /m² Histo
-## m² :: ymiary Bronowice 2 Pokoje 43.63 m 2 Parter Wolne Zobacz Skontaktuj się z nami 698 080 zł 16 000 zł /m² Historia ceny 3 Wymiary Bronowice A M.A07 0 2 43.63 m 2 Wolne 698 080.00 zł 16 000.00 zł /m² Skontaktuj się z nami M.A08 3 Wymiary Bronowic
-COUNT Klatka 12
-## Klatka :: na zł zł Liczba pokoi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejsz
-## Klatka :: oi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - 
-## Klatka ::  m 2 m 2 Liczba pokoi 2 3 Piętro 0 1 2 3 Sortuj: Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejsz
+##### https://api.dane.gov.pl/1.4/datasets/5248/resources?per_page=50
+LEN 119092
+COUNT http 346
+## http :: ": [{"relationships": {"dataset": {"data": {"id": "5248", "type": "dataset"}, "links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow"}}, "institution": {"data": {"id": "1378", "type": 
+## http :: ary-bronow"}}, "institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70832", "links": {"self": "https://api.dane.gov.pl/1.4/res
+## http :: ane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70832", "links": {"self": "https://api.dane.gov.pl/1.4/resources/70832,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronowice-raport-2025-08-04"}, "type": "resource", "attr
+COUNT modified 50
+## modified :: "", "special_signs": [], "has_dynamic_data": true, "jsonld_file_size": null, "downloads_count": 0, "modified": "2025-08-06T15:59:57Z", "is_chart_creation_blocked": false, "has_research_data": false, "title": "Ceny ofertowe mieszka\u0144 dewelopera 
+## modified :: "", "special_signs": [], "has_dynamic_data": true, "jsonld_file_size": null, "downloads_count": 0, "modified": "2025-08-06T16:00:51Z", "is_chart_creation_blocked": false, "has_research_data": false, "title": "Ceny ofertowe mieszka\u0144 dewelopera 
+## modified :: , "special_signs": [], "has_dynamic_data": true, "jsonld_file_size": null, "downloads_count": 817, "modified": "2025-09-21T21:04:24Z", "is_chart_creation_blocked": false, "has_research_data": false, "title": "Ceny ofertowe mieszka\u0144 dewelopera 
+COUNT source 299
+## source :: 78,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70832", "links": {"self": "https://api.dane.gov.pl/1.4/resources/70832,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronowice-raport-2025-08-04"}, "type": "resource", "attributes": {"media_type": "website
+## source :: sources/70832,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronowice-raport-2025-08-04"}, "type": "resource", "attributes": {"media_type": "website", "format": "html", "has_high_value_data_from_ec_list": false, "regions": [{"hierarchy_label": "Pol
+## source :: "openness_score": 3, "jsonld_file_url": null, "files": [], "link": "https://api.dane.gov.pl/media/resources/20250805/uproszczone_dane_mieszkan_walidacja_danegov.csv", "file_size": null, "file_url": "", "csv_download_url": null, "description": " D
+##### https://api.dane.gov.pl/1.4/datasets/5248
+LEN 3372
+COUNT http 7
+## http :: "}, "data": {"id": "5248", "type": "dataset", "relationships": {"resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow/resources"}, "meta": {"count": 50}}, "institution":
+## http :: "count": 50}}, "institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}, "showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/da
+## http :: ne.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}, "showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow/showcases"}, "meta": {"count": 0}}}, "links": {"sel
+COUNT modified 1
+## modified :: ount": 0, "has_high_value_data_from_ec_list": false, "category": null, "has_research_data": false, "modified": "2025-08-07T19:09:14Z", "keywords": ["Nieruchomo\u015bci", "Deweloper", "ceny mieszka\u0144", "Mieszkania"], "license_description": "", "
+COUNT source 5
+## source :: 4/datasets/5248", "language": "pl"}, "data": {"id": "5248", "type": "dataset", "relationships": {"resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow/resources"}, "meta":
+## source :: d": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow/resources"}, "meta": {"count": 50}}, "institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.
+## source :: dewelopera-3-wymiary-bronow"}, "attributes": {"url": "http://www.3wymiarybronowice.pl", "archived_resources_files_url": "https://api.dane.gov.pl/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow/resources/files/download", "license_
+##### https://api.dane.gov.pl/1.4/datasets/70681
+ERR <HTTPError 404: 'Not Found'>
