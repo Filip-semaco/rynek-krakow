@@ -1,0 +1,7 @@
+##### https://api.dane.gov.pl/1.4/datasets/822/resources?per_page=50
+LEN 6200
+COUNT onebutton 0
+COUNT title 3
+## title :: e": "Polska", "region_id": "85633723"}], "verified": "2024-11-01T03:59:30Z", "csv_file_url": null, "title": "Zbi\u00f3r numeracji adresowej w formacie CSV", "has_high_value_data": null, "openness_score": 3, "is_chart_creation_blocked": false, "f
+## title :: e": "Polska", "region_id": "85633723"}], "verified": "2025-05-01T04:16:45Z", "csv_file_url": null, "title": "Us\u0142uga WMS", "has_high_value_data": null, "openness_score": 4, "is_chart_creation_blocked": false, "files": [{"format": "xml", "dow
+## title :: e": "Polska", "region_id": "85633723"}], "verified": "2025-05-01T04:24:25Z", "csv_file_url": null, "title": "Zbi\u00f3r numeracji adresowej w formacie GML", "has_high_value_data": null, "openness_score": 1, "is_chart_creation_blocked": false, "f
