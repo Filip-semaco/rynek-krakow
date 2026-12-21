@@ -433,6 +433,21 @@ if __name__ == "__main__":
             inv = next(i for i in CFG["investments"] if i["id"] == iid)
             external.read_status(inv, inv["status_site"], dt.date.today().isoformat())
             print(open(external.STATUS / f"{iid}.json", encoding="utf-8").read()[-600:])
+    elif m == "resources":
+        # zasoby zbioru dane.gov.pl: data, tytuł, link do pliku (najnowsze na końcu)
+        for dsid in sys.argv[2:]:
+            out, page = [], 1
+            while page <= 20:
+                st, b, _ = fetch(f"https://api.dane.gov.pl/1.4/datasets/{dsid}/resources?per_page=100&page={page}", timeout=120)
+                j = json.loads(decode(b)); data = j.get("data", [])
+                for r in data:
+                    a = r.get("attributes", {})
+                    out.append((a.get("data_date") or a.get("created", "")[:10], a.get("modified", "")[:10], a.get("title", "")[:70], a.get("format"), a.get("link") or a.get("file_url") or a.get("download_url")))
+                if len(data) < 100: break
+                page += 1
+            out.sort()
+            print("##", dsid, "zasobów", len(out))
+            for x in out[:3] + [("...",)] + out[-8:]: print("  ", x)
     elif m == "rawhtml":
         # surowy HTML: linki i identyfikatory przydatne do znalezienia źródła danych
         for u in sys.argv[2:]:
