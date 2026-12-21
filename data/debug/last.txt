@@ -1,7 +1,58 @@
-##### https://api.dane.gov.pl/1.4/datasets/822/resources?per_page=50
-LEN 6200
-COUNT onebutton 0
-COUNT title 3
-## title :: e": "Polska", "region_id": "85633723"}], "verified": "2024-11-01T03:59:30Z", "csv_file_url": null, "title": "Zbi\u00f3r numeracji adresowej w formacie CSV", "has_high_value_data": null, "openness_score": 3, "is_chart_creation_blocked": false, "f
-## title :: e": "Polska", "region_id": "85633723"}], "verified": "2025-05-01T04:16:45Z", "csv_file_url": null, "title": "Us\u0142uga WMS", "has_high_value_data": null, "openness_score": 4, "is_chart_creation_blocked": false, "files": [{"format": "xml", "dow
-## title :: e": "Polska", "region_id": "85633723"}], "verified": "2025-05-01T04:24:25Z", "csv_file_url": null, "title": "Zbi\u00f3r numeracji adresowej w formacie GML", "has_high_value_data": null, "openness_score": 1, "is_chart_creation_blocked": false, "f
+## https://api.dane.gov.pl/1.4/datasets/70681 !! AttributeError("'NoneType' object has no attribute 'decode'")
+## https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/ !! AttributeError("'NoneType' object has no attribute 'decode'")
+## https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices.xml len 84549
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/01-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/01-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/02-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/02-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/03-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/03-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/04-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/04-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/05-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/05-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/06-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/06-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/07-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/07-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/08-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/08-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/09-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/09-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/10-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/10-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/11-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/11-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/12-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/12-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/13-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/13-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/14-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/14-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/15-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/15-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/16-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/16-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/17-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/17-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/18-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/18-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/19-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/19-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/20-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/20-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/21-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/21-12-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/22-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/23-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/24-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/25-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/26-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/27-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/28-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/29-10-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/29-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/30-10-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/30-11-2026.csv
+  L https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices/31-10-2026.csv
+  U adfeae64-874d-42b1-a04c-06c123f8cb27
