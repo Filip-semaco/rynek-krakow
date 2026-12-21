@@ -1,6 +1,13 @@
-##### https://api.dane.gov.pl/1.4/datasets/5248/resources?per_page=100
-LEN 119095
-COUNT link 202
-## link :: rsion": "1.4"}, "data": [{"relationships": {"dataset": {"data": {"id": "5248", "type": "dataset"}, "links": {"related": "https://api.dane.gov.pl/1.4/datasets/5248,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronow"}}, "institution": {"data": {"
-## link :: kan-dewelopera-3-wymiary-bronow"}}, "institution": {"data": {"id": "1378", "type": "institution"}, "links": {"related": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70832", "links": {"self": "https://ap
-## link :: d": "https://api.dane.gov.pl/1.4/institutions/1378,3-wymiary-bronowice-sp-z-oo"}}}, "id": "70832", "links": {"self": "https://api.dane.gov.pl/1.4/resources/70832,ceny-ofertowe-mieszkan-dewelopera-3-wymiary-bronowice-raport-2025-08-04"}, "type":
+## 5248 zasobów 50
+   ('2025-08-04', '2025-08-06', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-08-0', 'html', 'https://api.dane.gov.pl/media/resources/20250805/uproszczone_dane_mieszkan_walidacja_danegov.csv')
+   ('2025-08-05', '2025-08-06', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-08-0', 'html', 'https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice')
+   ('2025-08-05', '2025-08-06', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice sp. z o.o.', 'pdf', 'https://api.dane.gov.pl/media/resources/20250805/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o..pdf')
+   ('...',)
+   ('2025-09-14', '2025-09-14', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250914/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o._3.xlsx')
+   ('2025-09-15', '2025-09-15', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250915/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o._3.xlsx')
+   ('2025-09-16', '2025-09-16', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250916/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o..xlsx')
+   ('2025-09-17', '2025-09-17', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250917/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o..xlsx')
+   ('2025-09-18', '2025-09-19', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-08-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250919/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o._3.xlsx')
+   ('2025-09-19', '2025-09-19', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-08-1', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250919/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o..xlsx')
+   ('2025-09-20', '2025-09-20', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-2', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250920/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o._3.xlsx')
+   ('2025-09-21', '2025-09-21', 'Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice raport 2025-09-2', 'xlsx', 'https://api.dane.gov.pl/media/resources/20250921/Ceny_ofertowe_mieszka%C5%84_dewelopera_3_Wymiary_Bronowice_sp._z_o.o._4.xlsx')
