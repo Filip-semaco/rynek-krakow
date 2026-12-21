@@ -120,10 +120,12 @@ def read_status(inv, conf, today):
     if not st: print(inv["id"], "status: brak odczytu"); return
     ex = set(conf.get("exclude", []))
     st = {(int(re.sub(r"\D", "", str(k)) or 0) if mode != "regex" else k): v for k, v in st.items()}
-    rec = {"total": (inv.get("total_units") if mode == "pages" and isinstance(inv.get("total_units"), int) else len(st)), "read": len(st),
+    hidden = conf.get("hidden_sold") and isinstance(inv.get("total_units"), int)
+    rec = {"total": (inv.get("total_units") if (mode == "pages" or hidden) and isinstance(inv.get("total_units"), int) else len(st)), "read": len(st),
            "available": sum(1 for k, v in st.items() if v == "Dostępne"),
            "reserved": sum(1 for k, v in st.items() if v == "Rezerwacja"),
-           "sold": sum(1 for k, v in st.items() if v == "Sprzedane" and k not in ex),
+           # strona nie pokazuje sprzedanych lokali: sprzedane = lokale w inwestycji − lokale widoczne na stronie
+           "sold": sum(1 for k, v in st.items() if v == "Sprzedane" and k not in ex) + (inv["total_units"] - len(st) if hidden else 0),
            "excluded": len(ex),
            "sold_nr": sorted(k for k, v in st.items() if v == "Sprzedane" and k not in ex),
            "reserved_nr": sorted(k for k, v in st.items() if v == "Rezerwacja")}

@@ -723,10 +723,13 @@
         "mode": "regex",
         "url": "https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice",
         "regex": "(?P<id>M\\.[A-Z]\\d+) \\d+ \\d+ (?P<area>\\d+[.,]\\d+) m 2 (?P<status>Wolne|Rezerwacja|Sprzedane) (?P<price>\\d[\\d ]*[.,]\\d\\d) zł (?P<ppm2>\\d[\\d ]*[.,]\\d\\d) zł",
-        "start": null,
-        "exclude": []
+        "start": "2025-08-04",
+        "exclude": [],
+        "hidden_sold": true,
+        "start_estimated": true
       },
-      "note": "ul. Stelmachów, Bronowice; 3 budynki (A, B, C). Deweloper nie ma jeszcze pliku jawności cen na dane.gov.pl (zbiór 70681 bez zasobów, 21.12.2026) – ceny, metraże i statusy (wolne / rezerwacja / sprzedane) ze strony q3dlocum.pl, odczyt 2× w tygodniu. Tempo pojawi się po zebraniu historii (60 dni)."
+      "note": "ul. Stelmachów, Bronowice; 3 budynki (A, B, C), 98 mieszkań. Plik jawności cen Q3D (onebutton) to stały cennik wszystkich 98 mieszkań od 09.2025 – sprzedanych z niego nie widać. Strona q3dlocum.pl pokazuje tylko mieszkania w ofercie (wolne i rezerwacje), więc sprzedane = 98 − widoczne na stronie. Start sprzedaży nieznany; przyjęto 04.08.2025 (pierwsze dane publiczne), więc tempo do czasu zebrania 60 dni historii statusów jest zawyżone.",
+      "total_units": 98
     }
   ],
   "verify_patterns": [

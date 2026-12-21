@@ -1,2 +1,2 @@
 Kontrola jakości 2026-12-21
-Bez uwag.
+- 3 Wymiary Bronowice (Q3D Locum): liczba lokali w konfiguracji 98 < dostępne + sprzedane 100 – zaktualizuj total_units.

@@ -281,6 +281,8 @@ def sales_model(inv, res):
                      sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
         if ms.get("window"):
             t.update(kind="internal", sold=ms["contracts"], start=ms["window"][0])
+        elif inv.get("status_site", {}).get("start_estimated"):
+            t["kind"] = "estimated"        # start sprzedaży nieznany – średnia od przyjętej daty
             w0, s0 = ms["window"]
             t.update(sold_w=ms["contracts"] - s0, months_w=round(months(date.fromisoformat(w0), asof), 1))
     elif inv.get("internal"):
