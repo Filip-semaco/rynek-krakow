@@ -245,7 +245,7 @@ def sales_model(inv, res):
         return max(1.0, (b - a).days / 30.44)
     if auto_total and avail is not None:
         total = avail + res.get("_sold_all", 0)
-    if total and not full and not inv.get("internal") and not inv.get("manual_sales") and avail is not None:
+    if total and not full and not inv.get("internal") and not inv.get("manual_sales") and not inv.get("status_site") and avail is not None:
         floor = avail + res.get("_sold_all", 0)      # dostępne + sprzedane od pierwszej migawki
         if floor > total:
             res.setdefault("warnings", []).append(f"Podana liczba lokali ({total}) jest mniejsza niż dostępne + sprzedane od {res['data_since']} ({floor}); przyjęto co najmniej {floor}.")
