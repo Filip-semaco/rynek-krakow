@@ -1,2 +1,7 @@
-70681 HTTP 404
-5248 Ceny ofertowe mieszkań dewelopera 3 Wymiary Bronowice | None | 2025-08-07T19:09:14Z
+##### https://api.dane.gov.pl/1.4/datasets/70681/resources?per_page=5
+LEN 365
+COUNT onebutton 0
+COUNT http 1
+## http :: /70681/resources?per_page=5", "count": 0, "aggregations": {}, "language": "pl"}, "links": {"self": "https://api.dane.gov.pl/1.4/datasets/70681/resources?per_page=5&page=1"}}
+##### https://api.dane.gov.pl/1.4/datasets/70681
+ERR <HTTPError 404: 'Not Found'>
