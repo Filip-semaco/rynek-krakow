@@ -280,11 +280,11 @@ def sales_model(inv, res):
             t.update(kind="internal", sold=ms["contracts"], start=ms["start"], months=round(months(start, asof), 1),
                      sold_w=ms["contracts"], months_w=round(months(start, asof), 1))
         if ms.get("window"):
-            t.update(kind="internal", sold=ms["contracts"], start=ms["window"][0])
+            w0, s0 = ms["window"]
+            t.update(kind="internal", sold=ms["contracts"], start=w0,
+                     sold_w=ms["contracts"] - s0, months_w=round(months(date.fromisoformat(w0), asof), 1))
         elif inv.get("status_site", {}).get("start_estimated"):
             t["kind"] = "estimated"        # start sprzedaży nieznany – średnia od przyjętej daty
-            w0, s0 = ms["window"]
-            t.update(sold_w=ms["contracts"] - s0, months_w=round(months(date.fromisoformat(w0), asof), 1))
     elif inv.get("internal"):
         d = json.loads((ROOT / "data" / "internal" / "own_sales.json").read_text("utf-8")).get(inv["id"], {})
         ds = [x[2] for x in d.get("contracts", []) + d.get("reservations", []) if x[2]]
