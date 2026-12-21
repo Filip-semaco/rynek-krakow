@@ -166,6 +166,15 @@
         ".xml",
         ".json"
       ]
+    },
+    "q3d-3wb": {
+      "kind": "catalog",
+      "url": "https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/19d58077-cfcd-40ef-822e-2d023073c541/prices.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".json"
+      ]
     }
   },
   "investments": [
@@ -707,7 +716,7 @@
       "name": "3 Wymiary Bronowice (Q3D Locum)",
       "developer": "3 Wymiary Bronowice sp. z o.o. (Q3D)",
       "own": false,
-      "source": "site",
+      "source": "q3d-3wb",
       "match": [],
       "group": "nowopark",
       "status_site": {
