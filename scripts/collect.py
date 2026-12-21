@@ -433,6 +433,11 @@ if __name__ == "__main__":
             inv = next(i for i in CFG["investments"] if i["id"] == iid)
             external.read_status(inv, inv["status_site"], dt.date.today().isoformat())
             print(open(external.STATUS / f"{iid}.json", encoding="utf-8").read()[-600:])
+    elif m == "jsonattr":
+        for u in sys.argv[2:]:
+            st, b, _ = fetch(u, timeout=120); j = json.loads(decode(b)); d = j.get("data")
+            for x in (d if isinstance(d, list) else [d]):
+                print("##", x.get("id"), json.dumps(x.get("attributes", {}), ensure_ascii=False)[:1500])
     elif m == "resources":
         # zasoby zbioru dane.gov.pl: data, tytuł, link do pliku (najnowsze na końcu)
         for dsid in sys.argv[2:]:
