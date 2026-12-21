@@ -1,7 +1,17 @@
-##### https://api.dane.gov.pl/1.4/datasets/70681/resources?per_page=5
-LEN 365
+##### https://q3dlocum.pl/inwestycje/krakow/3-wymiary-bronowice
+LEN 36637
+COUNT transparent 0
 COUNT onebutton 0
-COUNT http 1
-## http :: /70681/resources?per_page=5", "count": 0, "aggregations": {}, "language": "pl"}, "links": {"self": "https://api.dane.gov.pl/1.4/datasets/70681/resources?per_page=5&page=1"}}
-##### https://api.dane.gov.pl/1.4/datasets/70681
-ERR <HTTPError 404: 'Not Found'>
+COUNT prices 0
+COUNT Wolne 224
+## Wolne :: : Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba poko
+## Wolne :: A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od największej Piętro - od naj
+## Wolne :: : Brak Inwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba poko
+COUNT Rezerwacja 44
+## Rezerwacja :: nwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmni
+## Rezerwacja ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od największej Piętro 
+## Rezerwacja :: nwestycja - od A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmni
+COUNT Sprzedane 12
+## Sprzedane :: d A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczb
+## Sprzedane ::  - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczba pokoi - od najwię
+## Sprzedane :: d A do Z Inwestycja - od Z do A Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Powierzchnia - od najmniejszych Powierzchnia - od największych Liczba pokoi - od najmniejszej Liczb
