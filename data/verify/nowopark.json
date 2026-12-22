@@ -45,5 +45,13 @@
 },
 "mode": "sum",
 "units_total": 206
+},
+"2026-12-22": {
+"total": 168,
+"parts": {
+"https://rynekpierwotny.pl/oferty/semaco/nowopark-krakow-czyzyny-20590/": 168
+},
+"mode": "sum",
+"units_total": 206
 }
 }
