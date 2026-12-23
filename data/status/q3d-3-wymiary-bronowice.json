@@ -42,5 +42,27 @@
 "M.C15",
 "M.C16"
 ]
+},
+"2026-12-23": {
+"total": 98,
+"read": 50,
+"available": 39,
+"reserved": 11,
+"sold": 48,
+"excluded": 0,
+"sold_nr": [],
+"reserved_nr": [
+"M.A20",
+"M.A32",
+"M.B07",
+"M.B12",
+"M.B19",
+"M.B27",
+"M.B32",
+"M.C05",
+"M.C07",
+"M.C15",
+"M.C16"
+]
 }
 }
