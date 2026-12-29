@@ -1,360 +1,372 @@
 {
  "nowopark": {
-  "files": 409,
+  "files": 414,
   "range": [
    "2025-11-14",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "nowopark": {
-    "snapshots": 60,
+    "snapshots": 61,
     "latest_units": 206
    }
   }
  },
  "nowedabie": {
-  "files": 88,
+  "files": 93,
   "range": [
    "2026-09-28",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "nowe-dabie": {
-    "snapshots": 14,
-    "latest_units": 27
+    "snapshots": 15,
+    "latest_units": 26
    }
   }
  },
  "dasta3": {
-  "files": 470,
+  "files": 475,
   "range": [
    "2025-09-11",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "dasta-dabska": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 130
    }
   }
  },
  "proins": {
-  "files": 0,
-  "range": null
+  "files": 471,
+  "range": [
+   "2025-09-11",
+   "2026-12-25"
+  ],
+  "todo": 67,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "proins-centralna": {
+    "snapshots": 134,
+    "latest_units": 44
+   }
+  }
  },
  "symbioza": {
   "files": 1,
   "range": [
-   "2026-12-23",
-   "2026-12-23"
+   "2026-12-28",
+   "2026-12-28"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "symbioza": {
-    "snapshots": 4,
+    "snapshots": 5,
     "latest_units": 15
    }
   }
  },
  "atal": {
-  "files": 466,
+  "files": 471,
   "range": [
    "2025-09-11",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "atal-zakole-etap-A": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 81
    },
    "atal-zakole-etap-B": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 29
    }
   }
  },
  "skanska": {
-  "files": 471,
+  "files": 476,
   "range": [
    "2025-09-10",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "skanska-mogilska": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 199
    },
    "skanska-mazowiecka": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 167
    }
   }
  },
  "noho": {
-  "files": 471,
+  "files": 476,
   "range": [
    "2025-09-07",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "noho-mogilska": {
-    "snapshots": 70,
+    "snapshots": 71,
     "latest_units": 416
    },
    "noho-mogilska-najnowszy": {
-    "snapshots": 70,
+    "snapshots": 71,
     "latest_units": 48
    }
   }
  },
  "bryksy": {
-  "files": 198,
+  "files": 203,
   "range": [
    "2026-08-13",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "bryksy-bluszcz": {
-    "snapshots": 21,
+    "snapshots": 22,
     "latest_units": 16
    }
   }
  },
  "dd": {
-  "files": 477,
+  "files": 482,
   "range": [
    "2025-09-03",
-   "2026-12-23"
+   "2026-12-28"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "dd-przystanek-pradnik-etap-1": {
-    "snapshots": 70,
+    "snapshots": 71,
     "latest_units": 36
    },
    "dd-przystanek-pradnik-etap-2": {
-    "snapshots": 70,
+    "snapshots": 71,
     "latest_units": 181
    },
    "dd-wielicka-etap-11": {
-    "snapshots": 70,
+    "snapshots": 71,
     "latest_units": 66
    },
    "dd-wielicka-etap-12": {
-    "snapshots": 70,
-    "latest_units": 86
+    "snapshots": 71,
+    "latest_units": 87
    }
   }
  },
  "cyrino": {
-  "files": 32,
+  "files": 37,
   "range": [
    "2026-11-23",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "cyrino-trust": {
-    "snapshots": 6,
+    "snapshots": 7,
     "latest_units": 41
    }
   }
  },
  "develia-sa": {
-  "files": 517,
+  "files": 522,
   "range": [
    "2025-07-23",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "centralna-vita-budynek-C": {
-    "snapshots": 76,
+    "snapshots": 77,
     "latest_units": 155
    },
    "centralna-vita-budynek-D": {
-    "snapshots": 76,
+    "snapshots": 77,
     "latest_units": 92
    },
    "centralna-vita-budynek-E": {
-    "snapshots": 76,
+    "snapshots": 77,
     "latest_units": 2
    }
   }
  },
  "cascada": {
-  "files": 248,
+  "files": 253,
   "range": [
    "2026-04-21",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "imperial-cascada": {
-    "snapshots": 37,
+    "snapshots": 38,
     "latest_units": 47
    }
   }
  },
  "belcanto": {
-  "files": 57,
+  "files": 62,
   "range": [
    "2026-10-29",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "belcanto": {
-    "snapshots": 16,
+    "snapshots": 17,
     "latest_units": 112
    }
   }
  },
  "centralnie": {
-  "files": 146,
+  "files": 151,
   "range": [
    "2026-08-01",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "centralnie-czyzyny": {
-    "snapshots": 41,
-    "latest_units": 163
+    "snapshots": 42,
+    "latest_units": 162
    }
   }
  },
  "monument": {
-  "files": 471,
+  "files": 476,
   "range": [
    "2025-09-07",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "noho-monument": {
-    "snapshots": 135,
+    "snapshots": 136,
     "latest_units": 137
    }
   }
  },
  "bryksy-bronowice": {
-  "files": 200,
+  "files": 205,
   "range": [
    "2026-08-12",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "bryksy-gardenia": {
-    "snapshots": 21,
+    "snapshots": 22,
     "latest_units": 136
    }
   }
  },
  "bryksy-gosz2": {
-  "files": 198,
+  "files": 203,
   "range": [
    "2026-08-13",
-   "2026-12-24"
+   "2026-12-29"
   ],
-  "todo": 2,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "bryksy-bluszcz-2": {
-    "snapshots": 21,
+    "snapshots": 22,
     "latest_units": 79
    }
   }
  },
  "mog31": {
-  "files": 352,
+  "files": 357,
   "range": [
    "2026-01-07",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "mogilska-31": {
-    "snapshots": 52,
+    "snapshots": 53,
     "latest_units": 85
    }
   }
  },
  "interbud-frb": {
-  "files": 472,
+  "files": 477,
   "range": [
    "2025-09-08",
-   "2026-12-24"
+   "2026-12-29"
   ],
   "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "wislane-tarasy-2-a": {
-    "snapshots": 69,
-    "latest_units": 31
+    "snapshots": 70,
+    "latest_units": 32
    },
    "wislane-tarasy-2-b": {
-    "snapshots": 69,
+    "snapshots": 70,
     "latest_units": 98
    }
   }
  },
  "q3d-3wb": {
-  "files": 471,
+  "files": 476,
   "range": [
    "2025-09-09",
-   "2026-12-24"
+   "2026-12-29"
   ],
-  "todo": 67,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "q3d-3-wymiary-bronowice": {
-    "snapshots": 135,
+    "snapshots": 136,
     "latest_units": 98
    }
   }
