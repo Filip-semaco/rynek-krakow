@@ -1,11 +1,11 @@
 {
  "nowopark": {
-  "files": 414,
+  "files": 416,
   "range": [
    "2025-11-14",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -16,12 +16,12 @@
   }
  },
  "nowedabie": {
-  "files": 93,
+  "files": 95,
   "range": [
    "2026-09-28",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -32,12 +32,12 @@
   }
  },
  "dasta3": {
-  "files": 475,
+  "files": 477,
   "range": [
    "2025-09-11",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -48,12 +48,12 @@
   }
  },
  "proins": {
-  "files": 471,
+  "files": 473,
   "range": [
    "2025-09-11",
-   "2026-12-25"
+   "2026-12-27"
   ],
-  "todo": 67,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -66,10 +66,10 @@
  "symbioza": {
   "files": 1,
   "range": [
-   "2026-12-28",
-   "2026-12-28"
+   "2026-12-30",
+   "2026-12-30"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -80,12 +80,12 @@
   }
  },
  "atal": {
-  "files": 471,
+  "files": 473,
   "range": [
    "2025-09-11",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -100,12 +100,12 @@
   }
  },
  "skanska": {
-  "files": 476,
+  "files": 478,
   "range": [
    "2025-09-10",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -120,12 +120,12 @@
   }
  },
  "noho": {
-  "files": 476,
+  "files": 478,
   "range": [
    "2025-09-07",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -140,12 +140,12 @@
   }
  },
  "bryksy": {
-  "files": 203,
+  "files": 205,
   "range": [
    "2026-08-13",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -156,12 +156,12 @@
   }
  },
  "dd": {
-  "files": 482,
+  "files": 484,
   "range": [
    "2025-09-03",
-   "2026-12-28"
+   "2026-12-30"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -184,12 +184,12 @@
   }
  },
  "cyrino": {
-  "files": 37,
+  "files": 39,
   "range": [
    "2026-11-23",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -200,12 +200,12 @@
   }
  },
  "develia-sa": {
-  "files": 522,
+  "files": 524,
   "range": [
    "2025-07-23",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -224,12 +224,12 @@
   }
  },
  "cascada": {
-  "files": 253,
+  "files": 255,
   "range": [
    "2026-04-21",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -240,12 +240,12 @@
   }
  },
  "belcanto": {
-  "files": 62,
+  "files": 64,
   "range": [
    "2026-10-29",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -256,12 +256,12 @@
   }
  },
  "centralnie": {
-  "files": 151,
+  "files": 153,
   "range": [
    "2026-08-01",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -272,12 +272,12 @@
   }
  },
  "monument": {
-  "files": 476,
+  "files": 478,
   "range": [
    "2025-09-07",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -288,12 +288,12 @@
   }
  },
  "bryksy-bronowice": {
-  "files": 205,
+  "files": 207,
   "range": [
    "2026-08-12",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -304,12 +304,12 @@
   }
  },
  "bryksy-gosz2": {
-  "files": 203,
+  "files": 205,
   "range": [
    "2026-08-13",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -320,12 +320,12 @@
   }
  },
  "mog31": {
-  "files": 357,
+  "files": 359,
   "range": [
    "2026-01-07",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -336,12 +336,12 @@
   }
  },
  "interbud-frb": {
-  "files": 477,
+  "files": 479,
   "range": [
    "2025-09-08",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -356,12 +356,12 @@
   }
  },
  "q3d-3wb": {
-  "files": 476,
+  "files": 478,
   "range": [
    "2025-09-09",
-   "2026-12-29"
+   "2026-12-31"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
